@@ -1,0 +1,290 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>函数入侵 2.0.1 · 花园守卫手册</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-tap-highlight-color:transparent}body{margin:0;color:#183e39;background:#0b262a;min-height:100dvh;display:grid;place-items:center;font-family:"Microsoft YaHei",sans-serif}#app{container-type:inline-size;width:min(100vw,164dvh,1560px);position:relative;isolation:isolate}#page{position:relative;overflow:hidden;height:61cqw;background:#f6f2d9;border-radius:1.3cqw;font-size:1.43cqw}button{font:inherit;cursor:pointer;font-weight:800;border:none;color:inherit;background:transparent;padding:0;touch-action:manipulation;transition:filter .15s,transform .15s}button:hover{filter:brightness(1.09);transform:translateY(-.13cqw)}button:active{transform:translateY(.16cqw) scale(.97)}svg{width:100%;height:100%;display:block;overflow:visible}h1,h2,h3,p{margin:0}h1{font-size:5.5cqw;letter-spacing:.04em;line-height:1.22;font-weight:1000;text-shadow:0 .24cqw white}h2{font-size:2.65cqw}h3{font-size:1.8cqw}small,.small{font-size:1.2cqw;font-weight:bold}i{font:italic bold 1.25em Georgia}header,.row,.btn,.pill{display:flex;align-items:center;gap:1cqw}header{height:6cqw;padding:0 3cqw;background:#123f3b;color:#fff8dc}header b{font-size:1.85cqw}header small{color:#bbdec5}header svg,.btn svg{width:2cqw;height:2cqw}.sp{margin-left:auto}.btn{gap:.6cqw;justify-content:center;background:#1c574d;color:#fff9da;padding:.78cqw 1.42cqw;border-radius:1.1cqw;box-shadow:0 .32cqw #0c3531,inset 0 .13cqw #ffffff33;white-space:nowrap}.gold{background:linear-gradient(#ffec94,#ffbd49);color:#4f331a;box-shadow:0 .35cqw #b86826,inset 0 .15cqw #fff4b5}.paper{background:#fffae5;color:#17463f;box-shadow:0 .27cqw #b3b599}.pill{border-radius:4cqw;padding:.5cqw 1cqw;font-weight:bold;background:#103531;color:#ffde7e;font-size:1.4cqw}.sub{font:800 1.12cqw Georgia;letter-spacing:.2em}.hero{height:16cqw;display:flex;align-items:center;justify-content:center;gap:2cqw;background:radial-gradient(ellipse at center,#fffde8,transparent 72%)}.hero .unit{width:12cqw;height:12cqw}.unit{display:block;position:relative;flex-shrink:0}.chapters{display:flex;gap:2.3cqw;margin:0 5cqw}.chapter{width:43.85cqw;height:30.5cqw;position:relative;border-radius:2cqw;overflow:hidden;box-shadow:0 .55cqw #18483c,0 1cqw 2cqw #122d2c33;background:#154539;text-align:left;color:white}.chapter>svg,.land{position:absolute;inset:0;width:100%;height:100%}.chapter .inside{position:absolute;bottom:0;left:0;right:0;padding:4cqw 2cqw 1.6cqw;background:linear-gradient(transparent,#062e2de6 45%,#082e2dfd)}.chapter h2{letter-spacing:.04em}.chapter .unit{position:absolute;width:13cqw;height:13cqw;right:1cqw;bottom:6.7cqw;filter:drop-shadow(0 .3cqw .3cqw #08282866)}.chapter .pill{position:absolute;top:1.3cqw;left:1.3cqw}.chapter .arrow{background:#ffcf63;color:#193d37;border-radius:50%;width:4.3cqw;height:4.3cqw;display:grid;place-items:center;font-size:2.7cqw}.star{color:#ffda70}.center{justify-content:center;text-align:center}.home{background-color:#f6f1d6;background-image:linear-gradient(#48745509 1px,transparent 1px),linear-gradient(90deg,#48745509 1px,transparent 1px);background-size:2.3cqw 2.3cqw;height:100%}.map{position:relative;height:55cqw;color:white;overflow:hidden}.maptitle{position:absolute;top:3.4cqw;left:4cqw;background:#0b3837e6;border:1px solid #ffffff66;border-radius:1.3cqw;padding:1.4cqw 2cqw}.pin{position:absolute;width:15cqw;display:grid;justify-items:center;gap:.5cqw}.pin .unit{width:10cqw;height:10cqw;background:#fffbda;border:.42cqw solid #fff8ce;box-shadow:0 .55cqw #2b5246,0 0 0 .3cqw #16383699;border-radius:50%}.pin .pill{font-size:1.32cqw;white-space:nowrap;color:white}.pin:hover .unit{background:#ffd062}.mapline{position:absolute;inset:0}.deck{display:grid;grid-template-columns:repeat(5,1fr);gap:1.4cqw;padding:2cqw 4cqw}.entry{background:#fffced;border:.16cqw solid #d2dac0;box-shadow:0 .35cqw #ced5bc;border-radius:1.5cqw;height:19cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35cqw}.entry .unit{width:11cqw;height:11cqw}.gray{filter:grayscale(.8);opacity:.65}.tabs{padding:1.8cqw 4cqw 0}.entry .medal{font-size:4.7cqw;background:#ffde86;border:.5cqw double #a6612a;color:#844825;border-radius:50%;width:8cqw;height:8cqw;display:grid;place-items:center}.entry small{padding:0 .7cqw}
+#veil{position:absolute;inset:0;display:grid;place-items:center;background:#061e26a8;z-index:90;font-size:1.5cqw;backdrop-filter:blur(4px);border-radius:1cqw}#veil:empty{display:none}.panel{background:linear-gradient(160deg,#fffdeb,#f4efd7);border:.35cqw solid #fffef0;border-radius:2cqw;width:50cqw;text-align:center;padding:2.2cqw 3cqw;box-shadow:0 1cqw 0 #25443d,0 2cqw 8cqw #071a1cb3;animation:appear .25s ease-out}.panel .unit{width:15cqw;height:15cqw;margin:auto}.panel p{line-height:1.75;margin:1cqw auto 1.6cqw}.panel .small{color:#28705b;letter-spacing:.12em}.panel .btn{min-width:11cqw}.example{font:bold italic 2cqw Georgia;background:#dfead3;padding:.75cqw;border-radius:1cqw;margin:1cqw 0}.idle{animation:idle 3s ease-in-out infinite;transform-origin:50% 85%}@keyframes idle{50%{transform:translateY(-2%) rotate(-2deg)}}@keyframes appear{from{opacity:0;transform:scale(.9) translateY(4%)}}#toast{position:absolute;z-index:92;top:1.5cqw;left:50%;transform:translateX(-50%);font-size:1.4cqw;pointer-events:none;white-space:nowrap}#toast:empty{display:none}
+.battle{height:100%;background:#173f37;color:#fffce0}.night{background:#25264c}.battle header{height:5cqw;padding:0 1.4cqw;font-size:1.35cqw;background:#0002}.battle header .btn{padding:.47cqw .92cqw}.battle header b{font-size:1.65cqw}.hearts{color:#ff8984;letter-spacing:.1em}.meter{width:12cqw;height:.75cqw;border-radius:2cqw;overflow:hidden;background:#061e28}.meter div{background:#ffdb69;height:100%}.rack{display:flex;height:8.5cqw;align-items:center;gap:.7cqw;padding:0 1.45cqw}.seed{width:11.6cqw;height:7cqw;background:#fdf8d9;color:#133d39;position:relative;border-radius:1cqw;display:flex;align-items:center;justify-content:center;font-size:1.24cqw;box-shadow:0 .3cqw #071f28}.seed .unit{width:5.8cqw;height:6.4cqw}.seed .price{color:#915326;display:block;font:bold 1.36cqw Georgia;margin-top:.4cqw}.seed.on{outline:.29cqw solid #ffc541;background:#fff0a6}.seed.unavailable{opacity:.6}.seed .clock{position:absolute;inset:0;background:#122438bd;color:white;border-radius:inherit;font-size:2cqw;display:grid;place-items:center}.clock:empty{display:none}.bank{min-width:8cqw;text-align:center;color:#ffdf77;font-size:2.3cqw;font-weight:900}.arena{height:41.7cqw;position:relative;background:#799c62;overflow:hidden;border-block:.3cqw solid #0b2737}.night .arena{background:#525582}.grid{position:absolute;top:.55cqw;left:7.5cqw;width:90cqw;height:40cqw;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));isolation:isolate}.tile>svg{position:absolute;inset:0;pointer-events:none;overflow:hidden}.tile{display:block;min-width:0;min-height:0;width:100%;height:100%;overflow:hidden;appearance:none;border-radius:.9cqw;border:.09cqw solid #65885a70;background:linear-gradient(155deg,#d8efa6,#b8d98a);box-shadow:inset 0 -.44cqw #68895136,inset 0 .2cqw #fff4;position:relative}.tile:nth-child(even){background:linear-gradient(155deg,#bee597,#95c87d)}.night .tile{background:linear-gradient(155deg,#89b5b2,#689698);border-color:#35527766}.night .tile:nth-child(even){background:linear-gradient(155deg,#74aba3,#518a91)}.tile:hover,.tile.focus{background:#ffed9e;box-shadow:inset 0 0 0 .32cqw #ffb33f;transform:none;filter:none}.focus:after{content:"+";position:absolute;inset:0;display:grid;place-items:center;color:#3a7951;font-size:4cqw;animation:idle 1s infinite}.shield{position:absolute;left:-6.9cqw;width:6cqw;height:20%;display:grid;place-items:center}.warn{position:absolute;display:grid;place-items:center;height:20%;width:2.3cqw;pointer-events:none;right:-2.3cqw;color:#ffdf63;text-shadow:0 2px #762935;line-height:1;font-size:2.2cqw}.actor{position:absolute;pointer-events:none;width:9.6cqw;height:20%;z-index:3;transform-origin:50% 80%}.actor .unit{height:100%;width:100%}.enemy{z-index:4;cursor:help;pointer-events:auto}.enemy .unit{animation:walk .63s infinite alternate ease-in-out}.enemy.boss .unit{scale:1.14}.hp{position:absolute;bottom:.1cqw;left:21%;width:58%;height:.45cqw;border-radius:1cqw;background:#17382d}.hp div{height:100%;background:#ffac59;border-radius:inherit}.time{background:#242453;color:white;position:absolute;right:0;top:4%;border-radius:.7cqw;font:bold 1.28cqw Georgia;padding:.18cqw .4cqw}.foot{height:5.8cqw;display:flex;align-items:center;padding:0 1.55cqw;gap:1cqw;font-size:1.34cqw}.foot .btn{font-size:1.57cqw}.hint{flex:1;line-height:1.4}.anim{pointer-events:none;position:absolute;z-index:8}.hitnum{font:bold 1.75cqw Georgia;color:#fff;text-shadow:0 .16cqw .1cqw #23213f,-1px -1px #184332,1px -1px #184332;white-space:nowrap}.bolt{width:3.6cqw;height:.85cqw;transform:translateY(-50%);border-radius:100%;background:linear-gradient(90deg,transparent,#ffe357,#fff);box-shadow:1cqw 0 1cqw gold}.spark{border-radius:50%;width:.54cqw;height:.54cqw;box-shadow:0 0 .35cqw #fff}.hide{display:none!important}@keyframes walk{from{transform:rotate(-3deg) translateY(1%)}to{transform:rotate(3deg) translateY(-3%)}}.paused *{animation-play-state:paused!important}
+@media(orientation:portrait) and (max-width:780px){body:after{content:"横屏体验更佳 · 双指可放大";position:absolute;bottom:8vh;color:#c9ebd0;font-size:14px}}@media(prefers-reduced-motion:reduce){.idle,.enemy .unit{animation:none}}
+.seed.tutorial{animation:glow 1s infinite alternate}.enemy:hover{filter:drop-shadow(0 0 .25cqw #ffdf7f)}.actor .unit svg{filter:drop-shadow(0 .18cqw .05cqw #12342f28)}.tile:before{content:'';position:absolute;inset:.6cqw;background:radial-gradient(circle at 18% 78%,#fff6 0 .125cqw,transparent .14cqw),radial-gradient(circle at 90% 15%,#233b3120 0 .16cqw,transparent .18cqw)}.night .tile:before{background:radial-gradient(circle at 33% 28%,#fbffad99 0 .1cqw,transparent .2cqw),radial-gradient(circle at 85% 79%,#c6ffef88 0 .11cqw,transparent .15cqw)}.night .tile.focus,.night .tile:hover{background:#c2ced9}.hint{overflow-wrap:anywhere}.unit{pointer-events:none}.plant-idle{animation:idle 3s infinite ease-in-out}.seed .unit{width:5.45cqw}.seed{flex-shrink:1}.price{white-space:nowrap}@keyframes glow{to{box-shadow:0 0 1.2cqw .35cqw #ffdc5a}}.panel .unit{height:13cqw;width:13cqw}.enemy.boss .unit{scale:1.06}.shield{pointer-events:none}
+</style><body><div id=app><div id=page></div><div id=veil></div><div id=toast class=pill></div></div><script>
+
+
+const $=id=>document.getElementById(id), range=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''), ink='#163b39',dark='#311f43'
+let uid=0
+const path=(d,f,s='none',w=2.5)=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`,el=(x,y,a,b,f,s='none',w=2.5)=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`,group=(tf,body)=>`<g transform="${tf}">${body}</g>`,mirror=s=>s+group('translate(100 0) scale(-1 1)',s),
+svg=(body,v='0 0 100 100')=>`<svg viewBox="${v}" xmlns="http://www.w3.org/2000/svg" stroke-linejoin="round" stroke-linecap="round">${body}</svg>`,
+star=(x,y,r,c='#fff7c0')=>group(`translate(${x} ${y}) scale(${r/10})`,path('M0 -11Q1 0 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11',c))
+function grad(id,a,b){return `<linearGradient id="${id}" x2=".25" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`}
+function unit(j,txt='',young=false){
+let plant=j<7,id='m'+uid++,s=plant?ink:dark,
+[a,b]=[['#ccff85','#38bc85'],['#ffe57b','#ed8a31'],['#acfaff','#489cd5'],['#f3cbff','#8960da'],['#ffb997','#fa5e58'],['#aefff5','#4e9ed9'],['#ffe87b','#fb8d4b'],['#ade6ff','#637ece'],['#e7ccff','#9e69ca'],['#ffc591','#df5278'],['#ec819f','#703675'],['#ba97f5','#683b9f'],['#ffa68a','#d13d68'],['#ffe194','#ed712d'],['#86ebf2','#325db3'],['#ff91df','#a03ab6'],['#ff936d','#9a2972']][j],f=`url(#${id})`,
+out=`<defs>${grad(id,a,b)}</defs>`+el(50,90,35,6,'#18223538'),face='',eyes=mirror(el(36,42,4,6,s)+el(37,40,1.5,2,'white')+el(26,49,5,2.6,'#fc9087'))+path('M46 47Q50 51 54 47','none',s,2)
+if(plant){
+out+=mirror(path('M51 88Q20 98 8 69Q35 60 51 88','#50b873',s)+path('M46 87L19 74','none','#bcef8e',3)+path('M49 89Q26 100 20 84Q34 77 49 89','#a8de67',s))
+if(j===0)out+=mirror(path('M50 34Q20 29 22 5Q50 7 50 34',f,s)+path('M49 33L32 14','none','#38855a'))
+if(j===1)out+=range(12,i=>group(`rotate(${i*30} 50 44)`,el(50,20,12,18,f,'#793f2a')+el(48,12,4,6,'#fff29b')))
+if(j===2)out+=mirror(path('M23 76L8 75L6 32L16 19L29 36Z',f,s)+path('M6 32L16 40L16 74','none','#d9ffff',3))
+if(j===3)out+=mirror(path('M50 55Q7 52 11 15Q45 13 50 55',f,s)+path('M49 49Q26 24 50 2Q75 23 49 49',f,s))
+if(j===4)out+=path('M19 57Q7 63 5 47Q6 8 46 8Q87 3 95 46Q96 65 73 55Z',f,s)+el(26,26,9,6,'#fff4ca')+el(69,20,7,5,'#fff4ca')+el(48,14,4,3,'white')
+if(j===5)out+=mirror(path('M49 42Q-5 35 23 4Q50 2 49 42',f,s)+path('M44 39Q38 6 61 5Q73 25 44 39','#b9fffd',s))
+if(j===6)out+=mirror(path('M47 55L10 52L6 19L37 33L50 4L52 50Z',f,s)+path('M17 35L34 44','none','#fff9b3',4))
+out+=path(j===2?'M19 66L19 31L33 18H67L81 31V66Q50 80 19 66Z':'M18 59Q12 24 50 24Q87 24 82 59Q80 73 50 73Q20 73 18 59',j===4?'#fff1c8':j===1?'#ffce65':f,s,3)+path('M26 35Q31 29 40 29','none','#ffffffa6',3)+eyes
+if(j===5||j===3)out+=star(14,20,10)+star(85,32,7)
+}else{
+if(j!==14&&j!==15)out+=mirror(el(32,84,11,7,b,s))
+
+if([8,9,10,11,16].includes(j))out+=mirror(path(j===8?'M20 46L15 11Q39 18 41 34Z':'M36 43Q1 40 9 5Q14 24 42 20Z',j===8?f:'#ffdc8f',s,3))
+
+if(j===13||j>=15)out+=range(j===13?1:2,i=>el(50,12+i*10,24+8*i,7,'none','#ffdf80',3))
+
+if(j===9)out+=mirror(path('M19 76L6 85L4 69L14 54M15 58Q-4 50 4 27L14 39L19 29Q29 45 15 58',f,s)+path('M10 59L6 75','none','#ffe0a3',3))
+if(j===10||j===11)out+=mirror(path('M21 76L4 83L-1 60L5 38L22 30L30 69Z','#473255',s)+path('M5 48L19 38L19 51L5 57Z',j===11?'#ffbd47':'#97698b'))
+if(j===12||j===16)out+=mirror(path('M35 56L16 27L-4 9L1 32L-4 50Q11 43 15 60L27 55Z',f,s)+path('M0 17L17 48L4 37','none','#72234c',2))
+if(j===13)out+=mirror(path('M37 64Q6 57 1 18L19 26L25 12L34 37Z','#ffcd54',s)+path('M9 30L21 42L14 40','none','#fff0a1',3))
+if(j===14)out+=path('M20 60Q12 77 2 88L25 85L38 96L48 85L64 96L73 83L96 91L81 59Z',f,s)
+if(j===15)out+=mirror(path('M16 42Q-2 47 6 74T26 87Q7 72 23 50Z',f,s)+el(16,83,5,6,'#ffd479',s))
+let form={
+7:'M22 64Q18 48 40 28Q49 19 50 7Q56 23 65 31Q91 57 72 74Q44 91 22 64',
+8:'M16 58Q16 19 50 20Q84 19 84 58L87 70H13Z',
+9:'M14 62L19 38Q49 10 81 38L86 62L51 74Z',
+10:'M15 73L11 37L24 17H76L89 37L85 73Z',
+11:'M9 75L12 36L32 8H68L88 36L91 75Z',
+12:'M23 63Q14 24 50 23Q86 24 77 63L50 80Z',
+13:'M17 61Q15 17 50 17Q85 17 83 61Z',
+14:'M11 70Q19 51 20 36Q22 19 50 5Q82 17 82 39L92 68Z',
+15:'M10 53Q15 22 50 22Q85 22 90 53L72 65L54 58L40 67Z',
+16:'M17 69L6 34L38 18H68L94 34L83 69Z'
+}
+out+=path(form[j],f,s,3)
+if(j===7)out+=el(39,34,4,6,'#d9faff')+el(31,43,2,2,'#fff')
+if(j===8)out+=mirror(path('M18 18L30 25L23 31Z','#ff99ab'))+path('M45 22L50 31L55 22','#7e5aaa')
+if(j===9)out+=path('M26 33Q50 16 74 33L56 29L50 37L44 29Z','#ffde80',s)
+if(j===13)out+=path('M46 29L50 20L54 29L50 34Z','#fff19b')
+if(j===14)out+=path('M25 51Q22 28 50 26Q78 28 75 51L50 61Z','#283254','#97ffff',2)
+if(j===15)out+=mirror(el(23,37,4,3,'#ffeabe'))
+if(j===16)out+=mirror(path('M18 42L3 18L30 28Z','#ff7369',s)+path('M8 69L1 48L23 49Z','#ffbd56',s))
+if(j===10||j===11||j===16)out+=path('M11 39L20 18L50 9L80 18L89 39L50 32Z','#54497d',s)+path('M20 22L50 14L80 22L50 29Z','#8a78bd')+path('M50 12L57 24L50 37L43 24Z','#ffb449',s)
+if(j===11||j===16)out+=path('M30 20L24 3L41 11L50 0L61 11L77 3L70 20Z','#ffce62',s)+star(50,12,7)
+if(j===12)out+=path('M49 32Q26 7 51 3Q46 14 64 13L55 29Z',f,s)
+out+=mirror(j===7?el(39,46,4,5,s):path('M23 36L45 44Q32 59 23 36',j>=10?'#ffed8e':'white',s,2)+el(36,44,3,4,dark))+path('M45 51L50 48L55 51','none',s,2)
+}
+let w=plant?34:j===7?26:[8,12,14].includes(j)?35:41
+out+=`<rect x="${50-w}" y="54" rx="13" width="${2*w}" height="31" fill="${plant?'#fff9d9':'#281e40'}" stroke="${s}" stroke-width="3"/>`
+let symbol=txt||['ƒ′(x)','Σ','|x|','','ln','eˣ','√x','7','3x²','5x⁴','7x⁹','x²⁰','eˣ','2ˣ','ln x','exp(x²)','exp ×3'][j]
+let text=(v,y,size)=>`<text x="50" y="${y}" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="${size}" fill="${plant?s:'#fffbe1'}">${v}</text>`
+if(symbol.startsWith('exp ×'))out+=text('exp<tspan dy="-9" font-size="14">∘'+symbol.slice(-1)+'</tspan>',77,23)
+else if(/^exp\(x.\)$/.test(symbol))out+=text('e<tspan dy="-7" font-size="16">x<tspan dy="-5" font-size="13">'+symbol[5]+'</tspan></tspan>',80,26)
+else out+=j===3?path('M29 69H71','none',s,1.8)+text('dx³',82,15)+(young?'':text('d³',67,15)):text(symbol,plant?78:77,plant?25:Math.min(24,126/Math.max(1,symbol.length)))
+return `<span class="unit">${svg(out)}</span>`
+}
+function scene(n){
+let id='s'+uid++,a=n?'#665594':'#92ccad',b=n?'#423c78':'#549671',d=n?'#242551':'#195b50',l=n?'#ffdd84':'#ffefb2'
+let body=`<defs>${grad(id,n?'#302568':'#65cee2',n?'#eb93bc':'#fffcbe')}${grad(id+'h',n?'#63e5e7':'#fff4bb',n?'#315594':'#ed9b52')}</defs><rect width="800" height="560" fill="url(#${id})"/>`
+body+=el(570,123,94,94,'#fffbd52b')+el(570,123,70,70,'#fffbca')+(n?el(599,103,63,64,'#554484'):'')
+body+=range(48,i=>star((i*137)%796,i*23%266,2+i%5,'#fff9c7aa'))
+body+=range(5,i=>group('translate('+((i*213)%790-55)+' '+(80+i*51%128)+')',path('M0 30Q7 9 37 14Q68 -31 94 14Q124 9 142 30Z','#fffdea73')))
+body+=path('M0 270L116 135L205 223L353 101L551 285L689 162L800 255V450H0Z',a)+path('M275 165L353 101L433 175L367 146L343 164L326 146Z','#fff7e1ab')+path('M0 209Q250 319 469 252T800 243V500H0Z',b)
+function house(x,y,k){
+let glass=`url(#${id}h)`,frame=n?'#183662':'#633f38'
+return group('translate('+x+' '+y+') scale('+k+')',path('M-98 0V-93Q-83 -160 0 -185Q83 -160 98 -93V0Z',glass,frame,6)+path(n?'M-103 -92Q-99 -162 0 -192Q99 -162 103 -92Z':'M-118 -92L0 -202L118 -92Z',n?glass:'#de6353',frame,7)+path(n?'M-60 -93Q-55 -162 0 -192Q55 -162 60 -93M0 -192V-93M-87 -130H87':'M-86 -107L0 -186L86 -107','none',n?frame:'#ffb175',5)+path('M0 -194V-233L47 -218L0 -205','#f36a48',frame,5)+path('M-98 -47H98M-62 -90V-3M62 -90V-3','none',frame,6)+path('M-33 0V-54A33 33 0 0 1 33 -54V0Z',frame,frame)+el(0,-119,23,23,l,frame,5)+`<text x="0" y="-109" font-size="32" font-family="Georgia" font-weight="bold" font-style="italic" text-anchor="middle" fill="${frame}">${n?'e':'ƒ'}</text>`)
+}
+body+=house(184,331,.66)+house(440,331,.73)+house(302,345,1.16)
+body+=path('M0 338Q244 294 503 346T800 318V560H0Z',a)+path('M300 319C421 355 107 388 359 408S547 502 410 560H144Q476 460 287 441T300 319',n?'#948aca':'#ffe199')
+for(let i=0;i<22;i++){let x=i%2?800-(i*29)%242:(i*23)%171,y=325+i*7,k=.52+(i%7)*.13;body+=group('translate('+x+' '+y+') scale('+k+')',path('M0 12V-58','none',d,11)+path('M-58 -25L-28 -74L-46 -72L0 -165L46 -72L27 -74L59 -25Z',i%3?b:d,d,3)+path('M-37 -85L0 -165L21 -122L0 -134Z',a))}
+body+=path('M0 398Q130 337 293 473Q521 365 800 405V560H0Z',d)
+body+=range(48,i=>group(`translate(${i*103%810} ${437+i*37%108}) rotate(${i*37%130-65})`,el(0,0,15,44,i%3?b:a)+(i%2?star(0,-33,9,l):'')))
+return `<svg class="land" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">${body}</svg>`
+}
+
+
+const names=['一切归零','二次危机','幂次攀升','十秒的等待','多项式巨人','永生的函数','不同的底数','逆向生长','层层嵌套','指数之王'],world=['多项式庭院','指数温室'],
+data=[
+['求导草','每 2 秒向右发射一枚求导弹。每次命中求一次导，常数再求导就能归零。','3x² → 6x → 6 → 0',100,5,100],
+['求和花','每 12 秒生产 25 数能。种在后排，保护好它。','Σ　+25 / 12s',50,7,100],
+['绝对值墙','用 800 点耐久拦住同一行的敌人，给后方植物争取时间。','|x|　800 HP',50,20,800],
+['三阶导数花','种下时只有分母。生长 10 秒，分子出现后，每 4 秒连续求导三次。','D³ (x⁴) = 24x',175,15,130],
+['对数菇','一次性陷阱。种在指数怪左侧的空格，它经过时剥掉一层指数。也能直接种在指数怪脚下。普通敌人不会触发。','ln(eˣ) = x',75,6,1],
+['指数兰','每 9 秒自动寻找本行右侧的对数怪，用指数还原它。再交给求导草。','exp(ln(x³)) = x³',100,12,100],
+['根号草','每 8 秒对本行右侧的偶次单项式开平方。限正半轴且系数是完全平方数，优先在求导前命中。','√(4x⁸) = 2x⁴',100,10,110],
+['常数滴','蓝色小水滴，移动稍快。常数只需一发求导弹。','D(7) = 0'],
+['幂芽兽','紫色尖耳，携带一到三次幂。上标越高，需要的求导次数越多。','D(3x²) = 6x'],
+['角盔兽','四至六次幂长出双角。出生时系数越大，啃咬伤害越高。','D(5x⁴) = 20x³'],
+['重甲兽','七次及以上的幂函数。头盔随阶数下降而脱落，三阶导数花是好帮手。','D³(x⁸) = 336x⁵'],
+['多项式巨人','先用三发攻击破盾。攻破 15、10、5 阶时，巨人会在两侧召唤援军。剩五阶时速度翻倍。','x²⁰ + 5x¹⁰ + 100'],
+['自然指数翼','红翼怪不怕求导，求导草会自动跳过它。在它经过的路上种下对数菇。','eˣ → ln → x'],
+['金环指数翼','底数改成了 2 或 3。一次对数后得到带常数因子的直线，再求导两次。','ln(2ˣ) = x ln 2'],
+['对数幽灵','蓝色面罩，避开对数菇。先用指数兰把它还原成幂函数。','ln(x³) → exp → x³'],
+['嵌套幻翼','双光环携带高次指数。先用对数菇解开外层，再让根号草降阶。','ln(exp(x⁸)) = x⁸'],
+['指数之王','从中路入场。用三朵对数菇逐层剥离。首层脱落后，外壳尚存时每 20 秒恢复一层，最多三层。剥光后用求导收尾。','exp(exp(exp(x³)))']
+],unlocks=[[0,8,7],[1],[2,9],[3,10],[11],[4,12],[13],[5,14],[6,15],[16]],guides=[
+'先点亮起的求导草，再点中路金色格子。','数能每 6 秒自动增加 25。先种求和花，在三条来敌路线上补求导草。','五条路线全部开放。右边的箭头会提前 5 秒提示来敌。','预先在中路种三阶导数花。战斗开始后，等待 10 秒让分子长出来。','守住中路和相邻两行。金盾只能将巨人击退一次。','对数菇放在中路靠右的位置，求导草放在它左侧。对数菇用完记得补种。','先对金环怪取对数，再求导两次。普通敌人会越过对数菇。','指数兰只瞄准蓝色幽灵。优先守住中路，再补上下两行。','根号草放前面，求导草放后面。等指数外壳消失，根号草就能出手。','中路最右侧连续放三朵对数菇。首层脱落后 20 秒内剥光，否则会重新长出一层。']
+const icons={book:'M2 5Q7 2 12 6Q17 2 22 5V20Q17 17 12 21Q7 17 2 20ZM12 6V21',cup:'M6 3H18V10Q18 16 12 16Q6 16 6 10ZM6 6H2Q2 12 6 12M18 6H22Q22 12 18 12M12 16V21M7 21H17',home:'M2 11L12 2L22 11M5 9V21H19V9M10 21V14H14V21',back:'M21 12H3L11 4M3 12L11 20',sound:'M3 9H7L13 4V20L7 15H3ZM17 9Q20 12 17 15M20 5Q26 12 20 19',mute:'M3 9H7L13 4V20L7 15H3ZM17 9L23 15M23 9L17 15',leaf:'M4 20L16 8M6 18Q-2 4 21 2Q23 22 6 18',pause:'M7 5V19M17 5V19'}
+const icon=k=>svg(path(icons[k],'none','currentColor',2.1),'0 0 24 24')
+let save={done:[],seen:[],kills:0,peels:0,perfect:0,ripe:0,roots:0,silent:false},audio,lv=0,mode='home',game,rate=1,timer,active=0
+try{save.done=JSON.parse(localStorage.fiGarden||'[]');Object.assign(save,JSON.parse(localStorage.garden2||'{}'))}catch{}
+function keep(){try{localStorage.garden2=JSON.stringify(save)}catch{}}
+function tone(freq,end,vol,len,wave='sine',delay=0){if(save.silent||!audio)return;let o=audio.createOscillator(),a=audio.createGain(),t=audio.currentTime+delay;o.type=wave;o.frequency.setValueAtTime(freq,t);o.frequency.exponentialRampToValueAtTime(end,t+len);a.gain.setValueAtTime(.0001,t);a.gain.linearRampToValueAtTime(vol,t+.008);a.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(a);a.connect(audio.destination);o.start(t);o.stop(t+len)}
+function chime(arr){arr.forEach((f,i)=>tone(f,f*1.01,.09,.38,'sine',i*.09))}
+function sound(k){switch(k){case 'hit':tone(230,52,.16,.13,'triangle');tone(870,200,.035,.07,'square');break;case 'boom':tone(170,36,.25,.32,'triangle');tone(490,80,.048,.13,'sawtooth');break;case 'plant':tone(190,650,.12,.14);tone(670,830,.07,.17,'sine',.06);break;case 'cast':chime([493,740,987]);break;case 'kill':tone(520,1170,.1,.17);tone(220,55,.14,.19,'triangle');break;case 'shot':tone(800,290,.045,.08,'triangle');break;case 'bite':tone(94,45,.09,.11,'sawtooth');break;default:tone(570,780,.045,.09)}}
+document.addEventListener('pointerdown',()=>{try{audio??=new AudioContext();if(audio.state==='suspended')audio.resume()}catch{}},{capture:true})
+document.addEventListener('click',e=>{if(e.target.closest('button'))sound('tap')},true)
+const btn=(title,action,cls='',id='')=>`<button id="${id}" class="btn ${cls}" onclick="${action}">${title}</button>`,volBtn=()=>btn(icon(save.silent?'mute':'sound'),'toggleSound()','','vol')
+function toggleSound(){save.silent=!save.silent;keep();$('vol').innerHTML=icon(save.silent?'mute':'sound');chime([523,659])}
+function toast(v){clearTimeout(timer);$('toast').textContent=v;timer=setTimeout(()=>$('toast').textContent='',2400)}
+function closePop(){$('veil').innerHTML='';$('page').classList.remove('paused')}
+function pop(title,body,actions,top=''){$('page').classList.add('paused');$('veil').innerHTML=`<div class="panel"><div class="small">${top}</div><h2>${title}</h2>${body}<div class="row center">${actions}</div></div>`}
+function show(h,m){closePop();mode=m;$('toast').textContent='';$('page').innerHTML=h}
+const nav=(name,more='')=>`<header>${btn(icon('back')+' 主页','home()')}<b>${name}</b><div class="sp"></div>${more}${volBtn()}</header>`
+function home(){let next=names.findIndex((_,i)=>!save.done.includes(i));if(next<0)next=9
+show(`<div class="home"><header>${icon('leaf')}<b>花园守卫手册</b><small>v2.0.1</small><small> /　${save.done.length} 关已完成</small><div class="sp"></div>${btn(icon('book')+' 图鉴','book(0)')}${btn(icon('cup')+' 成就','awards()')}${volBtn()}</header>
+<div class="hero"><div class="idle">${unit(0)}</div><div style="text-align:center"><div class="sub">FUNCTION　INVASION</div><h1>函数入侵</h1></div><div class="idle" style="animation-delay:-1.5s">${unit(12)}</div></div>
+<div class="chapters">${world.map((w,i)=>`<button class="chapter" onclick="map(${i})">${scene(i)}<div class="pill">第${i?'二':'一'}章　·　${save.done.filter(k=>Math.floor(k/5)===i).length} / 5</div>${unit(i?16:11)}<div class="inside row"><div><h2>${w}</h2><small style="color:#c2e7cb">${i?'指数 · 对数 · 复合函数':'常数 · 幂函数 · 高阶导数'}</small></div><div class="sp arrow">→</div></div></button>`).join('')}</div><div class="row center" style="height:8.5cqw">${btn((save.done.length?'继续旅程':'新手教程')+'　'+num(next)+' '+names[next]+'　▶','enter('+next+')','gold')}${btn('操作说明','help()','paper')}</div></div>`,'home')}
+const num=i=>`${i<5?1:2}-${i%5+1}`
+function map(n){show(nav(world[n],btn(icon('book')+' 图鉴','book(0)'))+`<div class="map">${scene(n)}<div class="maptitle"><small>第 ${n+1} 章　 /　任选关卡试炼</small><h2>${world[n]}</h2></div><div class="mapline">${svg('<path d="M12 36L31 26L50 36L69 23L88 32" stroke="#14333277" stroke-width="1.5" fill="none"/><path d="M12 36L31 26L50 36L69 23L88 32" stroke="#ffe69a" stroke-width=".65" stroke-dasharray="1.2 1.7" fill="none"/>','0 0 100 55')}</div>${range(5,k=>{let i=n*5+k;return `<button class="pin" style="left:${[4.5,23.5,42.5,61.5,80.5][k]}%;top:${[31,21,31,18,27][k]}cqw" onclick="enter(${i})">${unit([8,1,9,3,11,12,13,14,15,16][i])}<span class="pill">${save.done.includes(i)?'★ ':''}${num(i)} ${names[i]}</span></button>`})}</div>`,'map')}
+function book(tab){show(`<div class="home">${nav('生物图鉴')}<div class="row tabs">${['植物 07','敌人 10'].map((s,i)=>btn(s,`book(${i})`,tab===i?'gold':'paper')).join('')}<small class="sp">点击卡片查看运算与克制方法</small></div><div class="deck">${range(tab?10:7,i=>{let j=tab?i+7:i;return `<button class="entry" onclick="detail(${j})">${unit(j)}<h3>${data[j][0]}</h3><small>${num(unlocks.findIndex(u=>u.includes(j)))}　${save.seen.includes(j)?'已发现':'预览'}</small></button>`})}</div></div>`,'book')}
+const goals=()=>[['初次归零','消灭 1 只敌人',save.kills,1,'0'],['百次归零','消灭 100 只敌人',save.kills,100,'Σ'],['分子开花','养成 1 株三阶花',save.ripe,1,'d³'],['完好如初','满耐久完成一关',save.perfect,1,'♥'],['巨人倒下','完成 1-5',+save.done.includes(4),1,'xⁿ'],['剥去外壳','取对数 10 次',save.peels,10,'ln'],['根号妙手','成功开方 3 次',save.roots,3,'√'],['温室守卫','完成 2-5',+save.done.includes(9),1,'e'],['花园学者','发现 17 种角色',save.seen.length,17,'ƒ'],['全章通关','完成全部 10 关',save.done.length,10,'★']]
+function awards(){show(`<div class="home">${nav('成就手册')}<div class="tabs"><b>已获得 ${goals().filter(g=>g[2]>=g[3]).length} / 10</b>　·　保存在本机浏览器</div><div class="deck">${goals().map(([a,b,c,d,s])=>`<div class="entry ${c<d?'gray':''}"><i class="medal">${s}</i><h3>${a}</h3><small>${b}</small><small>${c>=d?'✓ 已获得':c+' / '+d}</small></div>`).join('')}</div></div>`,'awards')}
+function detail(j,fresh=false){let [name,info,example,cost,cd]=data[j];pop('',unit(j)+`<h2>${name}</h2><div class="example">${example}</div><p>${info}${j<7?`<br><b>ϟ ${cost} 数能　·　冷却 ${cd} 秒</b>`:''}</p>`,(fresh&&game.queue.length>1?btn('略过其余 '+game.queue.length+' 张','skipCards()','paper'):'')+btn(fresh?'知道了　→':'返回图鉴',fresh?`learn(${j})`:'closePop()','gold'),fresh?(j<7?'新植物解锁':'新敌人出现'):'花园图鉴')}
+function skipCards(){for(let k of game.queue)if(!save.seen.includes(k))save.seen.push(k);game.queue=[];learn(game.current)}
+function learn(j){if(!save.seen.includes(j))save.seen.push(j);keep();intro()}
+function intro(){let j=game.current=game.queue.shift();if(j!=null)return detail(j,true)
+let key='rule'+lv;if(!save[key]||lv===0){pop(names[lv],`<p>${guides[lv]}</p>`+(lv===0?'<div class="example">3x → 3 → 0</div><p>敌人从右向左走，守住左边的原点。<br>每行有一次归零盾，之后每漏一只扣一颗心。</p>':''),btn('开始布阵',`save.rule${lv}=true;keep();closePop()`,'gold'),'关卡 '+num(lv)+'　·　'+(lv===0?'新手教程':'新特性'))}else closePop()}
+function help(){pop('守住原点','<p>选择植物，再点空格种下。开战前可自由布阵，开战后卡片有冷却。移除植物返还一半费用。<br>每 6 秒获得 25 数能。敌人从右边来，点击它可暂停查看公式。每行的金盾能清除普通敌人一次，巨人只会被击退。<br>数字键选卡，空格开战或暂停。提示会给出当关建议。</p>',btn('明白了','closePop()','gold'))}
+
+
+const sup=n=>String(n).replace(/./g,d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d])
+function waves(i){
+let events=[],rows=[[2],[2,1,3],[2,1,3,0,4]],n=[7,12,21,26,32][i]
+if(i<5){let rs=rows[Math.min(i,2)];for(let k=0;k<n;k++)events.push({at:k*[6,5,4,3.6,3.2][i]+Math.floor(k/5)*3,r:rs[k%rs.length],n:i===0?[1,0,1,1,0,1,1][k]:i===3&&k===0?8:1+(k*7+i)%[2,2,5,9,10][i]})
+if(i===4)events.push({at:76,r:2,n:20,kind:11})}
+else{
+let seq=['E 2 3 E 4 2 E 3 E 4','B 2 3 E 4 2 B 3 3 E 4 B 3','L 3 E 2 4 L 2 4 B 3 L 3 E 2','N 4 3 6 E 2 N 5 4 L 2 B 3 N 4 4','4 L 2 N 3 6 3 E 4 3 5 L 4 3 2 4 5 4 3 6 3 5'][i-5].split(' ')
+let rs=[[2],[2,1,3],[2,1,3,2,1],[2,1,3,0,4],[2,1,3,0,4]][i-5]
+seq.forEach((c,k)=>events.push({at:k*[6,5.6,5.6,5.4,4.6][i-5],r:rs[k%rs.length],kind:({E:12,B:13,L:14,N:15})[c],n:({E:1,B:1,L:3,N:8})[c]||Number(c)}))
+if(i===9)events.push({at:53,r:2,n:3,kind:16})
+}
+return events.sort((a,b)=>a.at-b.at)}
+function enter(i){
+lv=i;let events=waves(i),max=[0,1,2,3,3,4,4,5,6,6][i]
+let roster=[...new Set([...unlocks[i],...Array.from({length:max+1},(_,k)=>k),...events.map(e=>e.kind??rank(e.n)),...(i===9?[10]:[])])]
+game={run:false,ach:goals().map(g=>g[2]>=g[3]),t:0,hp:3,money:[150,200,250,350,525,325,475,600,725,800][i],plants:[],enemies:[],shots:[],cd:Array(7).fill(0),wards:Array(5).fill(true),events,total:events.length,pick:i===0?-1:i===3?3:i===7?5:i>=5?4:0,max,queue:roster.filter(j=>!save.seen.includes(j)),tut:i===0?1:0,stepNum:0}
+show(`<div class="battle ${i>4?'night':''}"><header>${btn(icon('home'),'leave()')}<b>${num(i)}　${names[i]}</b><span class="hearts" id=health></span><span class="sp small" id=count></span><div class=meter><div id=progress></div></div>${btn('提示','hint()')}${volBtn()}${btn(rate+'×','speed()','','fast')}${btn(icon('pause'),'pause()')}</header><div class="rack"><div class=bank id=bank></div>${range(max+1,j=>`<button id="seed${j}" class="seed" title="${data[j][1]}" onclick="pick(${j})">${unit(j)}<span>${['求导草','求和花','绝对值墙','三阶花','对数菇','指数兰','根号草'][j]}<span class=price>ϟ ${data[j][3]}</span></span><span class=clock></span></button>`)}<button class="seed sp" id=remove style="width:5cqw" onclick="pick(7)">×<br>移除</button></div>
+<div class=arena><div class=grid id=grid>${range(45,k=>`<button aria-label="${Math.floor(k/9)+1}行${k%9+1}列" class=tile id="tile${k}" onclick="place(${k})">${svg(group(`translate(${k*43%86+5} ${k*31%72+12})`,path('M-6 -6L0 2L4 -9L2 2L9 -3L3 5H-3Z','#235f3b31')+(k%6===1?el(3,-8,3,3,'#fffbc7'):'')))}</button>`)}${range(5,r=>`<div id="ward${r}" class=shield style="top:${r*20}%">${svg(path('M10 22L50 6L90 22L86 57Q81 79 50 94Q20 79 14 57Z','#fbb04c','#704b39',4)+path('M19 28L50 15L81 28L77 54Q72 73 50 84Q28 73 23 54Z','#ffdf79','#fff0aa',4)+'<text x="50" y="66" fill="#844f22" text-anchor="middle" font-size="50" font-family="Georgia" font-weight="bold">0</text>')}</div><div class=warn id="warn${r}" style="top:${r*20}%">◀</div>`)}</div></div>
+<div class=foot><div class=hint id=hint></div>${btn('重新布阵','restart()')}${btn('开始进攻 ▶','start()','gold','go')}</div></div>`,'battle')
+setHint(i===0?'① 点击上方的求导草卡片。':guides[i]);hud();intro()}
+function setHint(s){game.hint=s;$('hint').textContent=s}
+function hint(){pop(names[lv],`<p>${guides[lv]}</p><p>${game.pick>=0&&game.pick<7?data[game.pick][0]+' · '+data[game.pick][1]:'点击敌人查看运算方法。'}</p>`,btn('继续','closePop()','gold'))}
+function leave(){pop('返回主页？','<p>本次布阵将清空，已解锁的图鉴与成就保留。</p>',btn('继续','closePop()')+btn('返回主页','home()','gold'))}
+function pause(){pop('已暂停',`<p>${num(lv)}　${names[lv]}　·　${Math.floor(game.t)} 秒</p>`,btn('主页','home()')+btn('重开',`enter(${lv})`)+btn('继续战斗','closePop()','gold'))}
+function restart(){pop('重新布阵？','<p>本关时间、数能和植物会重置。</p>',btn('取消','closePop()')+btn('重开本关',`enter(${lv})`,'gold'))}
+function speed(){rate=3-rate;$('fast').textContent=rate+'×'}
+function pick(j){let g=game;if(j>g.max&&j!==7)return
+if(g.tut&&j!==0)return toast('先完成中路布阵')
+g.pick=j;if(g.tut===3)return;if(g.tut){g.tut=2;setHint('② 在中间一行点击金色的 + 格，种下求导草。')}else setHint(j===7?'移除已种的植物，返还一半数能。':data[j][1]);hud()}
+function start(){let g=game;if(g.run)return
+if(g.tut&&g.tut<3)return toast(g.tut===1?'先选求导草':'先点中路金色格')
+g.run=true;g.tut=0;$('go').classList.add('hide');setHint(lv===0?'观察公式变化，求导弹会把 ax 变成 a，下一发就能归零。':guides[lv]);chime([392,523,659]);hud()}
+function hud(){let g=game;$('bank').textContent='ϟ '+g.money;$('health').textContent='♥'.repeat(g.hp)+'♡'.repeat(3-g.hp);$('count').textContent='来敌 '+(g.total-g.events.length)+' / '+g.total;$('progress').style.width=100*(1-g.events.length/g.total)+'%'
+for(let j=0;j<=g.max;j++){let el=$('seed'+j);el.className='seed'+(g.pick===j||j===0&&g.tut===1?' on':'')+(g.money<data[j][3]?' unavailable':'');el.classList.toggle('tutorial',g.tut===1&&j===0);el.lastChild.textContent=g.cd[j]>0?Math.ceil(g.cd[j])+'s':''}
+$('remove').classList.toggle('on',g.pick===7);$('tile20').classList.toggle('focus',g.tut===2)
+for(let r=0;r<5;r++){$('ward'+r).style.opacity=g.wards[r]?1:.18;$('warn'+r).style.display=g.events.some(e=>e.r===r&&e.at<g.t+5)?'':'none'}}
+function node(cl,x,r,html=''){let n=document.createElement('div');n.className=cl;n.style.left=(x*10+.2)+'cqw';n.style.top=(r*20)+'%';n.innerHTML=html;$('grid').appendChild(n);return n}
+function anim(el,frames,d,del=false){let a=el.animate(frames,{duration:d/rate,easing:'ease-out'});if(del)a.onfinish=()=>el.remove()}
+function fx(x,r,text,color='#ffea7d',n=7){if(text){let e=node('anim hitnum',x+.2,r+.16,text);anim(e,[{translate:'0 0',scale:'.7'},{translate:'0 -1.7cqw',scale:'1.2',offset:.3},{translate:'0 -4cqw',opacity:0}],760,true)}
+for(let i=0;i<n;i++){let a=i*6.28/n,z=2+Math.random()*3,e=node('anim spark',x+.46,r+.47);e.style.background=i%3?color:'#fff';anim(e,[{scale:1.45},{translate:Math.cos(a)*z+'cqw '+Math.sin(a)*z+'cqw',opacity:0,scale:.25}],380,true)}}
+function place(k){let g=game,x=k%9,r=Math.floor(k/9),j=g.pick,old=g.plants.find(p=>p.k===k)
+if(g.tut===1||j<0)return toast('先点求导草卡片')
+if(g.tut===2&&k!==20)return toast('点中路的金色 + 格')
+if(j===7){if(old){g.money+=Math.floor(data[old.j][3]/2);old.el.remove();g.plants.splice(g.plants.indexOf(old),1);hud()}return}
+if(old)return toast('此格已种植')
+if(g.cd[j]>0||g.money<data[j][3])return toast(g.cd[j]>0?'冷却中，还需 '+Math.ceil(g.cd[j])+' 秒':'数能不足，每 6 秒自动获得 25')
+let e=g.enemies.find(e=>e.r===r&&Math.abs(e.x-x)<.52)
+if(e&&!(j===4&&e.layers))return toast('敌人占据了这个位置')
+let p={j,k,x,r,h:data[j][5],wait:j===3?10:j===1?12:0,age:0,el:node('actor',x,r,unit(j,'',j===3)+'<div class="hp hide"><div></div></div><span class=time hidden></span>')}
+if(j===3){p.el.lastChild.hidden=false;p.el.lastChild.textContent='10s'}
+p.el.firstChild.classList.add('plant-idle');p.el.firstChild.style.animationDelay=(-k%4)+'s';g.plants.push(p);g.money-=data[j][3];if(g.run)g.cd[j]=data[j][4]
+anim(p.el,[{scale:.1},{scale:1.17,offset:.65},{scale:1}],320);sound('plant');fx(x,r,'','#aeff83')
+if(g.tut){g.tut=3;setHint('③ 点击右下角「开始进攻」，看求导草怎样消灭来敌。')}else if(!g.run)setHint('可以继续布阵。点击「开始进攻」后开始计时。')
+if(e&&j===4)peel(p,e);hud()}
+function rank(n){return n===0?7:n<=3?8:n<=6?9:10}
+function fmt(e,short=false){
+if(e.log)return 'ln(x³)'
+if(e.layers){if(e.base)return e.base+'ˣ'
+if(e.layers>1&&short)return 'exp ×'+e.layers
+let s=e.n===1?'eˣ':short?'exp(x'+sup(e.n)+')':'exp(x'+sup(e.n)+')';for(let i=1;i<e.layers;i++)s='exp('+s+')';return s}
+if(e.base)return (e.n?'x ':'')+'ln '+e.base
+if(short&&e.terms.length>1)return 'x'+sup(e.n)+'+…'
+return e.terms.map(([a,n])=>(n&&a===1n?'':short&&String(a).length>5?'…':String(a))+(n?'x'+(n>1?sup(n):''):'')).join(' + ')||'0'}
+function redraw(e){e.j=e.boss?e.kind:e.log||e.layers?e.kind:rank(e.n);e.el.innerHTML=unit(e.j,fmt(e,true))+(e.kind===16&&e.layers?'<span class=time>'+e.layers+' 层</span>':e.b?`<span class=time>盾 ${e.b}</span>`:'')}
+function inspect(e){
+if(game.pick===4&&e.layers&&!game.plants.some(p=>p.r===e.r&&p.x===Math.round(e.x))&&e.x>=-.49&&e.x<=8.49){place(e.r*9+Math.round(e.x));return}
+let guide=e.layers?'还需 '+e.layers+' 次 ln。选中对数菇后，直接点击敌人或在它左边布置陷阱。':e.log?'在同一行左侧种下指数兰。':'还需 '+(e.n+1)+' 次普通求导。'+(e.b?'先击破 '+e.b+' 层护盾。':'')
+pop(data[e.j][0],unit(e.j,fmt(e,true))+`<div class=example style="overflow-wrap:anywhere">${fmt(e)}</div><p>${guide}</p>`,btn('继续','closePop()','gold'))}
+function spawn({r,n,kind}){let g=game,a=kind?1:1+Math.floor(Math.random()*9),boss=kind===11||kind===16,x=Math.max(8,...g.enemies.filter(z=>z.r===r&&!z.dead).map(z=>z.x+1))
+let e={r,n,x,kind,a,boss,base:kind===13?2+Math.floor(Math.random()*2):0,log:kind===14,layers:kind===16?3:[12,13,15].includes(kind)?1:0,regen:20,b:kind===11?3:0,terms:kind===11?[[1n,20],[5n,10],[100n,0]]:[[BigInt(a),n]],v:boss?.102:n===0?.29:.20+Math.min(lv,4)*.009,el:node('actor enemy'+(boss?' boss':''),x,r),bite:0}
+e.el.onmouseenter=()=>{$('hint').textContent=data[e.j][0]+'　'+fmt(e)+'　·　'+(e.layers?'对数菇可剥离外壳':e.log?'使用指数兰':(e.n+1)+' 次普通求导可归零')};e.el.onmouseleave=()=>{if($('hint'))$('hint').textContent=g.hint};e.el.onclick=()=>inspect(e);g.enemies.push(e);redraw(e)
+if(boss){sound('boom');toast(data[kind][0]+' 出现！');setHint(guides[lv])}}
+function peel(p,e){p.h=0;p.el.remove();if(e.kind===16&&e.layers===3)e.regen=20;e.layers--;save.peels++;keep();redraw(e);fx(e.x,e.r,'ln → '+fmt(e,true),'#ff8976',15);sound('cast');if(!e.layers)setHint(fmt(e)+' 已经可以求导了。')}
+function hurt(e,j){if(e.dead)return
+let old=e.n
+if(e.b){e.b--;fx(e.x,e.r,'破盾');sound('boom')}
+else if(j===5){e.log=false;fx(e.x,e.r,'exp → x³','#83feff');sound('cast')}
+else if(j===6){e.n/=2;e.terms=[[BigInt(Math.round(Math.sqrt(Number(e.terms[0][0])))),e.n]];save.roots++;keep();fx(e.x,e.r,'√ → '+fmt(e,true));sound('cast')}
+else{for(let k=0;k<(j===3?3:1);k++)e.terms=e.terms.filter(z=>z[1]>0).map(([a,n])=>[a*BigInt(n),n-1])
+e.n=e.terms.length?e.terms[0][1]:-1
+if(e.kind===11){for(let q of [15,10,5])if(old>q&&e.n<=q){for(let r of [1,3])spawn({r,n:4});toast('巨人召唤了两只角盔兽！')}if(e.n<=5)e.v=.204}
+if(e.n<0){if(e.el.matches(':hover'))$('hint').textContent=game.hint;e.dead=true;game.money+=e.boss?100:5;save.kills++;keep();fx(e.x,e.r,'0  +'+(e.boss?100:5),'#ffe898',16);sound('kill');anim(e.el,[{scale:1.15,filter:'brightness(2)'},{rotate:'18deg',scale:.1,opacity:0}],235,true);if(!lv&&save.kills===1)setHint('归零成功！击败一只普通敌人获得 5 数能。试试右上角的 2× 加速。');return}
+fx(e.x,e.r,j===3?'D³':'′',j===3?'#fbc4ff':'#fff892',j===3?14:7);sound(j===3?'boom':'hit')}
+redraw(e);anim(e.el,[{filter:'brightness(2.6)',translate:'.7cqw 0',scale:'1.12 .88'},{filter:'brightness(1)',translate:'0 0',scale:1}],230)
+if(j===3||e.boss)anim($('grid'),[{translate:'.16cqw .05cqw'},{translate:'-.14cqw 0'},{translate:'0 0'}],110)}
+function valid(e,j){if(e.dead||e.layers||e.b&&j===6)return false;if(j===5)return e.log
+if(e.log)return false
+if(j===6)return !e.base&&e.terms.length===1&&e.n>=2&&e.n%2===0&&Number.isSafeInteger(Number(e.terms[0][0]))&&Number.isInteger(Math.sqrt(Number(e.terms[0][0])))
+return true}
+function fire(p,e){let j=p.j;p.wait=j===3?4:j===5?9:j===6?8:2
+let el=node('anim bolt',p.x+.2,p.r+.46);el.style.filter='hue-rotate('+({0:0,3:235,5:145,6:340}[j])+'deg)'
+game.shots.push({x:p.x+.45,e,el,j});sound('shot');anim(p.el,[{translate:'-.48cqw 0',scale:'.85 1.12'},{translate:'.23cqw 0',scale:'1.08 .96'},{translate:'0 0',scale:1}],260)}
+
+
+function tick(dt){let g=game;if(!g.run)return;let t=g.t+=dt;if(Math.floor(t/6)>Math.floor((t-dt)/6))g.money+=25
+for(let i=0;i<=g.max;i++)g.cd[i]=Math.max(0,g.cd[i]-dt)
+while(g.events.length&&g.events[0].at<=t)spawn(g.events.shift())
+for(let p of g.plants){
+if(p.h<=0)continue
+p.age+=dt;p.wait-=dt
+if(p.j===3&&p.age-dt<10&&p.age+1e-8>=10&&!p.ready){p.ready=true;p.el.firstChild.outerHTML=unit(3);p.el.lastChild.hidden=true;save.ripe++;keep();fx(p.x,p.r,'D³','#c5a1ff',14);chime([523,659,784])}
+if(p.j===3&&!p.ready)p.el.lastChild.textContent=Math.ceil(10-p.age)+'s'
+if(p.wait>1e-8||p.j===2)continue
+if(p.j===1){p.wait=12;g.money+=25;fx(p.x,p.r,'+25');tone(980,1400,.045,.2);continue}
+if(p.j===4){let e=g.enemies.find(e=>e.r===p.r&&!e.dead&&e.layers&&Math.abs(e.x-p.x)<.56);if(e)peel(p,e);continue}
+let e=g.enemies.filter(e=>e.r===p.r&&e.x>=p.x-.12&&e.x<=8.2&&valid(e,p.j)).sort((a,b)=>a.x-b.x)[0]
+if(e)fire(p,e)}
+g.shots=g.shots.filter(s=>{s.x+=dt*12;s.el.style.left=(s.x*10)+'cqw'
+if(s.e.dead||s.x>=s.e.x+.15){if(valid(s.e,s.j))hurt(s.e,s.j);s.el.remove();return false}return true})
+for(let e of g.enemies){if(e.dead)continue
+if(e.kind===16&&e.layers&&e.layers<3&&(e.regen-=dt)<=0){e.regen=20;if(e.layers<3){e.layers++;redraw(e);toast('指数之王恢复了一层外壳！')}}
+let wall=g.plants.find(p=>p.r===e.r&&p.j!==4&&p.h>0&&e.x>=p.x-.1&&e.x-p.x<.64)
+if(wall){wall.h-=dt*(e.boss?78:10+2*e.a);wall.el.children[1].classList.remove('hide');wall.el.children[1].firstChild.style.width=Math.max(0,100*wall.h/data[wall.j][5])+'%'
+if((e.bite-=dt)<=0){e.bite=.8;anim(wall.el,[{rotate:'-9deg',filter:'brightness(1.6)'},{rotate:'0deg',filter:'none'}],190);sound('bite')}
+if(wall.h<=0){wall.el.remove();fx(wall.x,wall.r,'','#85d583')}}
+else if(!g.enemies.some(z=>!z.dead&&z.r===e.r&&z.x<e.x&&e.x-z.x<.94))e.x-=dt*e.v
+if(e.x<-.6){
+if(g.wards[e.r]){g.wards[e.r]=false;for(let z of g.enemies)if(z.r===e.r&&!z.boss){z.dead=true;z.el.remove();fx(z.x,z.r,'0')}
+if(e.boss)e.x=3;toast('第 '+(e.r+1)+' 行归零盾已触发');sound('boom')}
+else{e.dead=true;e.el.remove();g.hp=Math.max(0,g.hp-(e.boss?3:1));sound('boom');toast('原点受损，耐久 −1')}}
+e.el.style.left=(e.x*10+.2)+'cqw';e.el.style.visibility=e.x>8.55?'hidden':'visible'}
+g.enemies=g.enemies.filter(e=>!e.dead);g.plants=g.plants.filter(p=>p.h>0)
+if(!g.hp||!g.enemies.length&&!g.events.length)finish(g.hp>0)}
+function finish(win){let g=game;g.run=false;hud()
+if(win){if(!save.done.includes(lv))save.done.push(lv);if(g.hp===3)save.perfect++;keep();chime([392,523,659,784,1046])}else chime([390,294,196])
+let won=goals().filter(([a,b,c,d],i)=>!g.ach[i]&&c>=d).map(z=>z[0]);pop(win?(lv===9?'指数之王已归零':lv===4?'巨人已归零':'守住了原点'):'原点失守',unit(win?lv<5?0:4:lv<5?11:16)+`<p>${num(lv)}　${names[lv]}　·　用时 ${Math.floor(g.t)} 秒　·　耐久 ${g.hp}/3<br>${win?'已完成 '+save.done.length+' / 10 关':guides[lv]}\n${won.length?'<br>★ 新成就 · '+won.join(' / '):''}</p>`,btn('返回主页','home()')+btn('再玩一次',`enter(${lv})`)+(win&&lv<9?btn(lv===4?'进入第二章':'下一关',`enter(${lv+1})`,'gold'):''),win?'胜利':'再试一次')}
+document.onkeydown=e=>{if(mode!=='battle'||e.repeat||$('veil').innerHTML)return
+if(e.key==='Escape')pause()
+if(/^[1-8]$/.test(e.key))pick(+e.key-1)
+if(e.code==='Space'){e.preventDefault();game.run?pause():start()}}
+let last=performance.now(),refresh=0
+function frame(now){let dt=Math.min(.12,(now-last)/1000)*rate;last=now
+if(mode==='battle'&&!$('veil').innerHTML&&game.run&&!document.hidden){while(dt>0&&game.run){tick(Math.min(dt,.025));dt-=.025}if(now>refresh){hud();refresh=now+90}}
+requestAnimationFrame(frame)}
+home();requestAnimationFrame(frame)
+
+</script></body></html>
