@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>函数入侵 7.0.0 · 运算图鉴 · 硬核数学</title>
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>函数入侵 8.1.0 · 运算图鉴 · 硬核数学</title>
 <style id="gameTheme">
 *{box-sizing:border-box;user-select:none;-webkit-tap-highlight-color:transparent}body{margin:0;color:#183e39;background:#0b262a;min-height:100dvh;display:grid;place-items:center;font-family:"Microsoft YaHei",sans-serif}#app{container-type:inline-size;width:min(100vw,164dvh,1560px);position:relative;isolation:isolate}#page{position:relative;overflow:hidden;height:61cqw;background:#f6f2d9;border-radius:1.3cqw;font-size:1.43cqw}button{font:inherit;cursor:pointer;font-weight:800;border:none;color:inherit;background:transparent;padding:0;touch-action:manipulation;transition:filter .15s,transform .15s}button:hover{filter:brightness(1.09);transform:translateY(-.13cqw)}button:active{transform:translateY(.16cqw) scale(.97)}svg{width:100%;height:100%;display:block;overflow:visible}h1,h2,h3,p{margin:0}h1{font-size:5.5cqw;letter-spacing:.04em;line-height:1.22;font-weight:1000;text-shadow:0 .24cqw white}h2{font-size:2.65cqw}h3{font-size:1.8cqw}small,.small{font-size:1.2cqw;font-weight:bold}i{font:italic bold 1.25em Georgia}header,.row,.btn,.pill{display:flex;align-items:center;gap:1cqw}header{height:6cqw;padding:0 3cqw;background:#123f3b;color:#fff8dc}header b{font-size:1.85cqw}header small{color:#bbdec5}header svg,.btn svg{width:2cqw;height:2cqw}.sp{margin-left:auto}.btn{gap:.6cqw;justify-content:center;background:#1c574d;color:#fff9da;padding:.78cqw 1.42cqw;border-radius:1.1cqw;box-shadow:0 .32cqw #0c3531,inset 0 .13cqw #ffffff33;white-space:nowrap}.gold{background:linear-gradient(#ffec94,#ffbd49);color:#4f331a;box-shadow:0 .35cqw #b86826,inset 0 .15cqw #fff4b5}.paper{background:#fffae5;color:#17463f;box-shadow:0 .27cqw #b3b599}.pill{border-radius:4cqw;padding:.5cqw 1cqw;font-weight:bold;background:#103531;color:#ffde7e;font-size:1.4cqw}.sub{font:800 1.12cqw Georgia;letter-spacing:.2em}.hero{height:16cqw;display:flex;align-items:center;justify-content:center;gap:2cqw;background:radial-gradient(ellipse at center,#fffde8,transparent 72%)}.hero .unit{width:12cqw;height:12cqw}.unit{display:block;position:relative;flex-shrink:0}.chapters{display:flex;gap:2.3cqw;margin:0 5cqw}.chapter{width:43.85cqw;height:30.5cqw;position:relative;border-radius:2cqw;overflow:hidden;box-shadow:0 .55cqw #18483c,0 1cqw 2cqw #122d2c33;background:#154539;text-align:left;color:white}.chapter>svg,.land{position:absolute;inset:0;width:100%;height:100%}.chapter .inside{position:absolute;bottom:0;left:0;right:0;padding:4cqw 2cqw 1.6cqw;background:linear-gradient(transparent,#062e2de6 45%,#082e2dfd)}.chapter h2{letter-spacing:.04em}.chapter .unit{position:absolute;width:13cqw;height:13cqw;right:1cqw;bottom:6.7cqw;filter:drop-shadow(0 .3cqw .3cqw #08282866)}.chapter .pill{position:absolute;top:1.3cqw;left:1.3cqw}.chapter .arrow{background:#ffcf63;color:#193d37;border-radius:50%;width:4.3cqw;height:4.3cqw;display:grid;place-items:center;font-size:2.7cqw}.star{color:#ffda70}.center{justify-content:center;text-align:center}.home{background-color:#f6f1d6;background-image:linear-gradient(#48745509 1px,transparent 1px),linear-gradient(90deg,#48745509 1px,transparent 1px);background-size:2.3cqw 2.3cqw;height:100%}.map{position:relative;height:55cqw;color:white;overflow:hidden}.maptitle{position:absolute;top:3.4cqw;left:4cqw;background:#0b3837e6;border:1px solid #ffffff66;border-radius:1.3cqw;padding:1.4cqw 2cqw}.pin{position:absolute;width:15cqw;display:grid;justify-items:center;gap:.5cqw}.pin .unit{width:10cqw;height:10cqw;background:#fffbda;border:.42cqw solid #fff8ce;box-shadow:0 .55cqw #2b5246,0 0 0 .3cqw #16383699;border-radius:50%}.pin .pill{font-size:1.32cqw;white-space:nowrap;color:white}.pin:hover .unit{background:#ffd062}.mapline{position:absolute;inset:0}.deck{display:grid;grid-template-columns:repeat(5,1fr);gap:1.4cqw;padding:2cqw 4cqw}.entry{background:#fffced;border:.16cqw solid #d2dac0;box-shadow:0 .35cqw #ced5bc;border-radius:1.5cqw;height:19cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35cqw}.entry .unit{width:11cqw;height:11cqw}.gray{filter:grayscale(.8);opacity:.65}.tabs{padding:1.8cqw 4cqw 0}.entry .medal{font-size:4.7cqw;background:#ffde86;border:.5cqw double #a6612a;color:#844825;border-radius:50%;width:8cqw;height:8cqw;display:grid;place-items:center}.entry small{padding:0 .7cqw}
 #veil{position:absolute;inset:0;display:grid;place-items:center;background:#061e26a8;z-index:90;font-size:1.5cqw;backdrop-filter:blur(4px);border-radius:1cqw}#veil:empty{display:none}.panel{background:linear-gradient(160deg,#fffdeb,#f4efd7);border:.35cqw solid #fffef0;border-radius:2cqw;width:50cqw;text-align:center;padding:2.2cqw 3cqw;box-shadow:0 1cqw 0 #25443d,0 2cqw 8cqw #071a1cb3;animation:appear .25s ease-out}.panel .unit{width:15cqw;height:15cqw;margin:auto}.panel p{line-height:1.75;margin:1cqw auto 1.6cqw}.panel .small{color:#28705b;letter-spacing:.12em}.panel .btn{min-width:9cqw}.panel .row.center{flex-wrap:wrap}.panel{max-height:59cqw;overflow:auto}.example{font:bold italic 2cqw Georgia;background:#dfead3;padding:.75cqw;border-radius:1cqw;margin:1cqw 0}.idle{animation:idle 3s ease-in-out infinite;transform-origin:50% 85%}@keyframes idle{50%{transform:translateY(-2%) rotate(-2deg)}}@keyframes appear{from{opacity:0;transform:scale(.9) translateY(4%)}}#toast{position:absolute;z-index:92;top:1.5cqw;left:50%;transform:translateX(-50%);font-size:1.4cqw;pointer-events:none;white-space:nowrap}#toast:empty{display:none}
@@ -224,6 +224,34 @@
 .library7 .deck{padding:.55cqw .5cqw 2cqw}
 
 
+.atlas8{min-width:0;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw}
+.atlas8 .row{padding:0 .5cqw}.atlas8 p{text-align:center;color:#a0c4ce;font-size:1.26cqw}
+#strip8{position:relative;display:flex;gap:1.2cqw;overflow:auto;scroll-snap-type:x proximity;scrollbar-color:#60beb2 #0e2132;scrollbar-width:thin;padding:.35cqw .25cqw 1.2cqw}
+#strip8 button{flex:none;width:20.6cqw;height:29cqw;scroll-snap-align:center}
+#strip8 small:last-child{color:#ffdc9a;margin-top:1cqw}
+#strip8 .landTitle b{font-size:1.93cqw}
+.surf8{animation:float8 5s ease-in-out infinite alternate}
+@keyframes float8{to{transform:translateY(16px)}}
+.route7 .stop7{width:16cqw}.route7 .stop7 b{font-size:1.19cqw}
+.tutorial8{text-align:center}.tutorial8 p{font-size:1.25cqw}.tutorial8 details{margin:.9cqw 0;color:#296557;cursor:pointer}
+#frame8{margin:1.2cqw 0;background:radial-gradient(ellipse at top,#234558,#0b1b30);color:#e3f6ff;border-radius:1.2cqw;height:18cqw;padding:1.4cqw;font-size:1.34cqw;line-height:1.5}
+#frame8 small{color:#9ee5d2}.eq8{font:bold italic 4cqw Georgia;color:#adffe0;height:9cqw;line-height:9cqw;animation:enter8 .48s}
+.eq8 strong,.eq8 sup,.drop8{color:#ffce67}.eq8 sup{line-height:0}
+.drop8{display:inline-block;animation:fall8 1.25s cubic-bezier(.2,.7,.3,1) both}
+@keyframes fall8{0%{transform:translate(11.5cqw,-2cqw) scale(.65)}68%{transform:translateY(.6cqw)}84%{transform:translateY(-.38cqw)}100%{transform:none}}
+@keyframes enter8{from{opacity:.3;translate:0 -.45cqw}}
+.battle.city8{background:#102f42}.city8 .grid .tile:nth-child(n){background-color:#10283c;border-color:#36707c}.city8 .grid .tile:nth-child(2n){background-color:#123045}
+.city8 .enemy:not(.boss) .expression{color:#ffada2}
+.city8 .grid .tile:hover{background:#225069}
+@media(prefers-reduced-motion:reduce){.surf8,.eq8,.drop8{animation:none}}
+
+.arrival .land{opacity:.28;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}.arrival{isolation:isolate}
+
+.try8{margin:-.5cqw 0 1cqw;color:#146c61}.try8 .btn{padding:.25cqw 1cqw;margin:0 .35cqw;font:italic bold 1.55cqw Georgia;min-height:0;background:#d0f0e7;color:#134848;box-shadow:none} .tutorial8 p{margin:.65cqw 0} .tutorial8 details{margin:.4cqw 0} .arrival{overflow:hidden}
+
+.try8{display:flex;align-items:center;justify-content:center;gap:.3cqw}.try8 .btn{min-width:6cqw}.tutorial8 .row{gap:.8cqw}
+.dim81{color:#78ffec;font:700 .41em/1 Georgia;vertical-align:.96em;margin-right:.16em;text-shadow:0 0 .18em #073343,0 .09em .08em #001b39}
+.fold81{width:8cqw;height:6cqw;border:.15cqw solid #80fff1;background:repeating-linear-gradient(90deg,#a1fbff50 0 .1cqw,transparent .1cqw 1cqw),repeating-linear-gradient(0deg,#a1fbff50 0 .1cqw,transparent .1cqw 1cqw);box-shadow:0 0 1cqw #6cf8ff}
 </style><body><div id=app><div id=page></div><div id=unlock role="status" aria-live="polite"></div><div id=veil></div><div id=toast class=pill></div></div><script>
 
 
@@ -235,7 +263,7 @@ star=(x,y,r,c='#fff7c0')=>group(`translate(${x} ${y}) scale(${r/10})`,path('M0 -
 function grad(id,a,b){return `<linearGradient id="${id}" x2=".25" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`}
 const symbols=['f′(x)','Σ','|x|','D³','ln','eˣ','√x','7','3x²','5x⁴','7x⁸','x²⁰','eˣ','2ˣ','ln(x³)','exp(x⁴)','exp∘³','arcsin','T','T₃','1/f','lim','D/D','sin x','cos x','sin x','cos x','1/x⁴','e⁻ˣ','sin x/x','(x²−1)/(x−1)','∞/∞','sin x','√x','sin 2x']
 function unit(j,txt='',young=false,field=false){
- const plant=isPlant(j),v=txt||symbols[j],c=plant?(['#71ffe1','#ffdd76','#94dcff','#c9aaff','#a4f6ac','#86cfff','#ffc082'][j]||({35:'#91efff',36:'#ffd88b'})[j]||'#86eeff'):[11,16,25,26,31,39,60].includes(j)?'#ffbf69':'#ff9188'
+ const plant=isPlant(j),v=txt||symbols[j],c=plant?(['#71ffe1','#ffdd76','#94dcff','#c9aaff','#a4f6ac','#86cfff','#ffc082'][j]||({35:'#91efff',36:'#ffd88b'})[j]||'#86eeff'):[11,16,25,26,31,39,60,80].includes(j)?'#ffbf69':'#ff9188'
  const line=(str,y,size)=>'<text x="50" y="'+y+'" font-size="'+size+'" text-anchor="middle" fill="'+c+'" font-family="Cambria Math,Times New Roman,serif" font-style="italic" font-weight="bold">'+str+'</text>'
  let body=line(v,66,Math.min(63,152/v.length))
  if(j===3||j===20||j===22){
@@ -262,8 +290,8 @@ measure.font='bold italic 100px "Cambria Math","Times New Roman",serif'
 function formulaLabel(e){
  const v=fmt(e),w=measure.measureText(v).width/100
  e.size=Math.min(w>5?2.88:w>2.5?3.45:4.85,86/Math.max(w,1))
- e.width=w*e.size+.8
- return '<span class="expression">'+v+'</span>'
+ e.width=w*e.size+.8+(e.dim===2?e.size*.69:0)
+ return '<span class="expression">'+(e.dim===2?'<sup class="dim81">ℝ²</sup>':'')+v+'</span>'
 }
 // Pack only intersecting expressions together. Separate rows reserve space for plants below.
 function arrange(g){
@@ -297,7 +325,7 @@ function arrange(g){
  }
  for(const p of g.plants)p.el.classList.toggle('shared',occupied.has(p.k))
 }
-function scene(n){if(n===5)return constellation();if(n===4)return temple();if(n>=2)return newScene(n)
+function scene(n){if(n===6)return surface8();if(n===5)return constellation();if(n===4)return temple();if(n>=2)return newScene(n)
 let id='s'+uid++,a=n?'#665594':'#92ccad',b=n?'#423c78':'#549671',d=n?'#242551':'#195b50',l=n?'#ffdd84':'#ffefb2'
 let body=`<defs>${grad(id,n?'#302568':'#65cee2',n?'#eb93bc':'#fffcbe')}${grad(id+'h',n?'#63e5e7':'#fff4bb',n?'#315594':'#ed9b52')}</defs><rect width="800" height="560" fill="url(#${id})"/>`
 body+=el(570,123,94,94,'#fffbd52b')+el(570,123,70,70,'#fffbca')+(n?el(599,103,63,64,'#554484'):'')
@@ -379,7 +407,7 @@ data.push(
 ['倍角狐','反三角按 0 ≤ x ≤ π/4 的主值区间计算。睡莲会先消去求导带来的常数倍，再还原出 2x。','arcsin(sin 2x) = 2x'])
 unlocks.push([17,23],[18,24],[34],[19,32],[25,26],[20,27],[21,28,33],[29,30],[22],[31])
 guides.push('中路先种反三角睡莲和求导草。只求导会让 sin x 在四种形态里循环。','第 2、3、4 行各配一对睡莲和求导草。薄荷能为睡莲争取冷却时间。','这里 0 ≤ x ≤ π/4，倍角也在主值区间。中路的睡莲可还原 2x。','游离鳐横跨整个实轴。中路和第 1、5 行准备泰勒蒲公英，后排求导收尾。','第 2、4 行各种睡莲和求导草。先用求导弹破三层盾，再让双子相隔不超过 12 秒归零。','在中路右侧放倒数藤，左侧放求导草。每只分式螺消耗一株藤。','在中路种极限莲花，等「就绪」后点敌人。水母选 +∞，海星选 0⁺。留 50 数能。','第 2、4 行各种极限莲花和求导草。点击面具，按题面指定的点取极限。','第 2、3、4 行布置双头花和求导草。观察 0/0 如何变成有限常数。','中路用洛必达双头花连续破三层，再求导。第 2、4 行留给极限莲花。')
-const isPlant=j=>j===61||j===62||j>=40&&j<=55||j===35||j===36||j<7||j>=17&&j<=22
+const isPlant=j=>j===81||j>=63&&j<=67||j===61||j===62||j>=40&&j<=55||j===35||j===36||j<7||j>=17&&j<=22
 const packs=[
 [0,1,2,3,17],[0,1,2,3,17,18],[0,1,2,3,17,18],[0,1,2,3,17,18,19],[0,1,2,3,17,18,19],
 [0,1,2,3,20],[0,1,2,3,20,21],[0,1,2,3,20,21],[0,1,2,3,20,21,22],[0,1,2,3,20,21,22]]
@@ -691,10 +719,95 @@ guides[27]='移位消元能把指数部分抵消，偏置会留下常数。纯�
 guides[28]='留意交错数列的偏置。两翼可用半周叠加或移位消元，再补差分。'
 guides[29]='中路用差分、移位消元和收敛透镜。半周叠加可以分担交错层，留墨水点杀漏网者。'
 raids[5][3]='移位消元能覆盖正负公比和简单指数。留一个位置处理三角项，别忘了中路的未定式。'
-const packs7=[[0,[0]],[1,[1,2]],[3,[3]],[5,[4,5,6]],[10,[17,18,19]],[15,[20,21,22]],[20,[35,36]],[25,[51,52,53,54]]]
-const research=[61,62,40,41,42,43,44,45,46,47,48,49,50,55]
+symbols.push('∂x','∂xy','y=0','y=x','∇²','∂y','x=0','lim','lim','lim','x=1','y=1','x²y','x²+y²','yeˣ','x³−y³','eˣcos y','F(x,y)')
+data.push(
+ ['偏导双生花','每 2.5 秒沿一个方向求导。点已种植的花切换 x / y，间隔 2 秒。青色 ℝ² 表示二元。只剩 x 仍能沿 y 归零。一元只允许沿 x。','ℝ²　x³y → ∂ᵧ → x³ → ∂ᵧ → 0',125,7,110],
+ ['混合偏导花','每 5 秒先对 x 求导，再对 y 求导。分开相加的两项会依次消失。','∂ᵧ∂ₓ(x²+y³) = 0',175,12,110],
+ ['截面刀','一次性陷阱，经过时固定一个变量。点刀切换 y=0、x=0、y=1、x=1。剩余变量统一记成 x，暂不支持的截面会跳过。','x²+y² → x²',75,6,1],
+ ['对角投影','每 10 秒把 y 换成 x。对角线上两项可能抵消，也可能叠成高次幂。','x³−y³ → x³−x³ = 0',100,9,100],
+ ['拉普拉斯花','生长 12 秒后每 7 秒把两个方向的二阶导数相加。大小相同、符号相反时就能相消。','∇²(x²−y²) = 2−2 = 0',225,15,135])
+data.length=75
+data.push(...[
+ ['双幂行者','看两个上标，沿次数小的方向求导，或者直接截面。','x⁵y²'],
+ ['分离体','两部分分别只含一个变量。混合偏导可同时清除。','x⁴+y³'],
+ ['耦合体','指数和幂相乘。可反复对 y 求导，也可以让 y 为零。','yeˣ+xy'],
+ ['镜像体','把 y 换成 x，观察差是否消失。','x³−y³'],
+ ['调和体','两方向二阶导相消。也可以取截面，继续用一元算符。','eˣcos y'],
+ ['曲面之主','中路四幕。混合幂、调和曲面、反对称式、直线。每幕需独立归零。','F(x,y) → x → 1 → 0']])
+world.push('双变量之城')
+names.push('第二个未知数','选择方向','分离与耦合','截面之间','镜像都市','调和共鸣','曲面之主')
+guides.push('中路先放偏导花，点花切换成 ∂y。求导草对二元式按 x 求导，青色 ℝ² 表示二元。只剩 y 时沿 x 求导归零，只剩 x 时沿 y 求导归零。','比较两个上标。试着让中路对 y 求导，两翼对 x 求导。','先对 x 再对 y，分离式就会消失。乘积项仍要继续处理。','截面刀默认 y=0。截面和对角投影会移除 ℝ²，之后不能再沿 y 求导。也可在布阵时点刀切换，注意给一元余式留求导草。','对角投影能让两边相同的项抵消。乘积却会叠成高次，考虑用偏导。','先在中路种下 ∇²，等待 12 秒。调和体也可先切 y=0，再取 ln。','中路留给 ∇²、对角投影与求导草。首领第二幕要抵消两方向的曲率，最后一幕用普通求导。')
+unlocks.push([75],[],[76],[77],[78],[79],[80])
+caps.push(4,5,6,7,7,8,9)
+raids.push(['维度坍缩',12,2650,'曲面之主提前降临。前五章的连续函数从五行穿插入场，留意指数、分式与三角项。',''])
+// IDs are permanent. Navigation, counts, boss keys and paths use chapter records.
+const chapters=world.map((name,id)=>{
+ let side=id===5,start=[0,5,10,15,20,25,30][id],code=side?'S1':String(id===6?6:id+1)
+ let edges=id===6?[[],[0],[0],[1,2],[1,2],[3,4],[5]]:[[],[0],[0],[1,2],[3]]
+ let levels=edges.map((_,k)=>start+k)
+ return {id,name,start,side,code,edges,levels,end:levels.at(-1),requires:[null,4,9,14,19,19,24][id]}
+})
+const ofLevel=i=>chapters.find(c=>c.levels.includes(i))
+const isFinal=i=>ofLevel(i)?.end===i
+const mainIds=chapters.filter(c=>!c.side).flatMap(c=>c.levels)
+const mainCount=()=>mainIds.filter(passed).length
+function migrate8(){
+ if(save.city8)return
+ save.grades??={}
+ for(let record of [save.grades,save.builds])for(let n=1;n<=5;n++)for(let p of ['','X']){
+  let key=p+'6-'+n,to=p+'S1-'+n
+  if(key in record){record[to]??=record[key];delete record[key]}
+ }
+ save.city8=true
+}
+function canOpen(i,x=false){
+ let c=ofLevel(i)
+ if(!c||x&&!isFinal(i))return false
+ if(save.full||passed(i))return true
+ if(x)return false
+ let prev=c.edges[i-c.start]
+ return prev.length?prev.some(k=>passed(c.start+k)):c.requires==null||passed(c.requires)
+}
+function nextMission(){
+ return mainIds.find(i=>!passed(i)&&openLevel(i)&&!ofLevel(i).edges.some(a=>a.includes(i-ofLevel(i).start)&&a.some(k=>passed(ofLevel(i).start+k))))??mainIds.find(i=>!passed(i)&&openLevel(i))??-1
+}
+function bonus(i){
+ let c=ofLevel(i),s=c.start
+ return {cash:i>=s+3&&passed(s+1)?75:0,cd:i>=s+3&&passed(s+2)?.82:1}
+}
+function surface8(){
+ let g=''
+ function pos(u,v){return (400+68*(u-v))+','+(248+25*(u+v)+12*(u*u-v*v))}
+ for(let a=0;a<=28;a++){
+  let u=a/5-2.8
+  for(let rev of [true,false])g+='<polyline fill="none" stroke="'+(rev?'#68f7eb':'#a4a0ff')+'" stroke-width="'+(a%7?1.4:3)+'" points="'+range(46,k=>{let v=k*5.6/45-2.8;return (rev?pos(u,v):pos(v,u))+' '})+'"/>'
+ }
+ return '<svg class="land" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice"><rect width="800" height="560" fill="#102344"/>'+range(40,i=>star(i*67%800,i*71%520,3))+'<g class="surf8">'+g+'</g></svg>'
+}
+function atlas8(side=false,focus=-1){
+ let ch=chapters.filter(c=>c.side===side)
+ return '<div class="atlas8"><div class="row">'+btn('分析大陆','atlasSwitch(false)',side?'':'gold')+btn('数学群岛','atlasSwitch(true)',side?'gold':'')+'<div class="sp"></div>'+btn('‹','pan8(-1)')+btn('›','pan8(1)')+'</div><div id="strip8">'+ch.map(c=>'<button id="land8'+c.id+'" class="landCard" onclick="map('+c.id+')">'+scene(c.id)+'<div class="num7">'+c.code+'</div><div class="badge7">'+c.levels.filter(passed).length+' / '+c.levels.length+'</div><div class="landTitle"><b>'+c.name+'</b><small>'+['幂与次数','指数与对数','相位与周期','极限与渐近','面积与对称','离散 · 差分与收敛','偏导与曲面'][c.id]+'</small><small>'+(openLevel(c.start)?'探索 →':'通过 '+num(c.requires)+' 开放')+'</small></div></button>').join('')+'</div><p>'+(side?'支线独立推进　·　工具可带回主线，离散敌人留在群岛':'主线战役　·　横向滚动切换章节　·　支路任选其一')+'</p></div>'
+}
+function focus8(id){
+ let el=$('strip8'),card=$('land8'+id)
+ if(!el)return
+ if(card)el.scrollLeft=card.offsetLeft-el.offsetLeft-(el.clientWidth-card.clientWidth)/2
+ el.onwheel=e=>{if(e.deltaY){e.preventDefault();el.scrollLeft+=e.deltaY}}
+}
+function pan8(d){$('strip8').scrollBy({left:d*$('strip8').clientWidth*.7,behavior:'smooth'})}
+function atlasSwitch(side){document.querySelector('.atlas8').outerHTML=atlas8(side);focus8(side?5:ofLevel(nextMission()<0?36:nextMission()).id)}
+function map(n){
+ let c=chapters[n],pts=n===6?[[10,28],[30,15],[30,38],[50,15],[50,38],[69,28],[89,28]]:[[11,28],[35,16],[35,38],[60,28],[84,28]]
+ let paths=c.edges.flatMap((arr,k)=>arr.map(j=>'M'+pts[j].join(' ')+'L'+pts[k].join(' '))).join(' ')
+ show('<div class="hub7">'+nav(c.name,btn('知识库 ✦ '+points(),'library()')+btn('推演台','lab()'))+'<div class="map route7">'+scene(n)+'<div class="routeinfo">'+c.code+'　'+(c.side?'支线 · 数学群岛':'主线 · 分岔任选一条')+'</div><button class="raidpin '+(openLevel(c.end,true)?'':'muted')+'" onclick="enter('+c.end+',true)">'+mission(c.end,true)+'　'+raids[n][0]+'<small>突袭 · '+raids[n][1]+' 槽</small>'+rankBadge(c.end,true)+'</button><div class="mapline">'+svg(path(paths,'none','#092747',1.6)+path(paths,'none','#ffd581',.44),'0 0 100 55')+'</div>'+c.levels.map((i,k)=>'<button class="stop7 '+(openLevel(i)?'':'muted')+'" style="left:'+pts[k][0]+'%;top:'+pts[k][1]+'cqw" onclick="enter('+i+')">'+unit([8,1,9,3,11,12,13,14,15,16,23,18,34,19,25,27,21,29,22,31,35,37,36,38,39,56,51,52,53,60,63,75,64,65,66,67,80][i])+'<b>'+num(i)+' '+names[i]+'</b><small>'+(!openLevel(i)?'未开放':k===1?'+75 初始数能':k===2?'种植冷却 −18%':isFinal(i)?'首领 · ✦ 2':'✦ 1')+'</small>'+rankBadge(i)+'</button>').join('')+'</div></div>','map')
+}
+
+const packs7=[[0,[0]],[1,[1,2]],[3,[3]],[5,[4,5,6]],[10,[17,18,19]],[15,[20,21,22]],[20,[35,36]],[25,[51,52,53,54]],[30,[63]],[31,[64]],[33,[65,66]],[35,[67]]]
+symbols[81]='ι'
+data[81]=['升维算子','一次性陷阱。让普通一元函数进入二元空间，原式保持不变。再用 ∂y 就能归零。首领、数列、祭司与未定式免疫。','ι(f)(x,y) = f(x)　·　∂ᵧι(f) = 0',225,24,1]
+const research=[81,61,62,40,41,42,43,44,45,46,47,48,49,50,55]
 const cards7=[...packs7.flatMap(p=>p[1]),...research]
-const price7=j=>[61,62,44,46,50,55].includes(j)?3:2
+const price7=j=>j===81?4:[61,62,44,46,50,55].includes(j)?3:2
 function migrate7(){
  save.research??=[]
  save.learned=[...new Set([...save.learned,0,...save.seen.filter(isPlant)])]
@@ -705,37 +818,107 @@ function migrate7(){
  for(const [i,list] of packs7)if(openLevel(i))for(const j of list)if(!save.learned.includes(j))save.learned.push(j)
 }
 const discovery=()=>Object.values(save.routes||{}).filter(v=>v.length>=3).length
-const points=()=>discovery()+save.done.length+save.done.filter(i=>i%5===4).length+2*save.raids.length-save.research.reduce((a,j)=>a+price7(j),0)
+const points=()=>discovery()+save.done.length+save.done.filter(isFinal).length+2*save.raids.length-save.research.reduce((a,j)=>a+price7(j),0)
 const owned=()=>cards7.filter(j=>save.full||save.learned.includes(j)||save.research.includes(j))
 function source7(j){
  if(research.includes(j))return '灵感 '+price7(j)+' ✦'
  let i=packs7.find(a=>a[1].includes(j))[0]
  return i?'开放 '+num(i):'初始'
 }
-function canOpen(i,x=false){
- if(i<0||i>=30||x&&i%5!==4)return false
- if(save.full||x&&passed(i)||!x&&passed(i))return true
- if(x)return false
- return i===0||(i%5===2?passed(i-2):i%5===3?passed(i-1)||passed(i-2):passed(i-1))
-}
-function nextMission(){
- let i=names.findIndex((_,i)=>!passed(i)&&openLevel(i)&&(i%5!==2||!passed(i-1)))
- return i<0?names.findIndex((_,i)=>!passed(i)&&openLevel(i)):i
-}
-function bonus(i){
- let s=i-i%5
- return {cash:i%5>=3&&passed(s+1)?75:0,cd:i%5>=3&&passed(s+2)?.82:1}
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 function routeNote(i){
- if(i%5===1)return '首通后，本章后两关开局 +75 数能'
- if(i%5===2)return '首通后，本章后两关种植冷却 −18%'
+ if(i-ofLevel(i).start===1)return '首通后，本章第 4 关起开局 +75 数能'
+ if(i-ofLevel(i).start===2)return '首通后，本章第 4 关起种植冷却 −18%'
  let b=bonus(i)
  return [b.cash?'+75 初始数能':'',b.cd<1?'卡片冷却 −18%':''].filter(Boolean).join('　')||'首通获得灵感 ✦'
 }
-function unlockPanel(added){
- pop('一组新算符', '<p>已加入知识库，可自由搭配。点卡片查看规则。</p>'+added.map(j=>'<button class="packrow" onclick="readPack('+j+')">'+unit(j)+'<div><b>'+data[j][0]+'</b><small>'+data[j][2]+'</small></div> ›</button>').join(''),btn('开始选卡','closePop()','gold'),'章节补给　/　'+added.length+' 张')
+const lessons8={
+0:'3x⁴|3 × 4 · x⁴⁻¹|12x³|右上角的 4 是次数，表示四个 x 相乘。|把 4 拉下来乘前面的 3，原次数减 1。|3 乘 4 得 12。再求导一次就变成 36x²。',
+1:'ϟ 50|12 秒　+25|ϟ 75|先看数能余额。|只要花还活着，每 12 秒生产一次。|这笔钱可以继续种植。',
+2:'800|800 − 60|740|墙挡住同行的敌人。|假设受到 60 点伤害。|剩下的耐久继续替你争取时间。',
+3:'x³|3x² → 6x|6|等分子长好再攻击。|把次数拉下来，连续做两次。|第三次得到常数，再求一次导才是 0。',
+4:'eˣ|ln(eˣ)|x|看最外层的指数。|ln 在问，e 的多少次方得到它？|答案正是上面的 x。',
+5:'ln(x²+1)|exp(ln(x²+1))|x²+1|看对数括号里的整体。|指数与自然对数互为逆运算。|括号内的每一项都保留。',
+6:'4x⁶|√4 · √(x³)²|2x³|这里 x 取非负值。|找两个相同的因子。|系数开方，次数减半。',
+17:'sin x|arcsin(sin x)|x|在 0 到 π/2 之间看角度。|已知正弦值，反查角度。|限制范围后才有唯一答案。',
+18:'第 6 格|时间回退 2 秒|回到第 7 格|记住敌人走过的位置。|假设两秒前它在第 7 格。|回到旧位置，后方有敌人时会提前停下。',
+19:'sin x|x − x³/3!|x − x³/6|只看零点附近。|用直线和一个弯曲的修正项近似原函数。|3! 是 3×2×1。离零点远时近似未必准确。',
+20:'1/x³|1 ÷ (1/x³)|x³|分母里的 x 不能为零。|把分子分母调换。|幂回到了上面，可以继续求导。',
+21:'1/x|1/10 → 1/100 → 1/1000|趋近 0|选 x 趋向正无穷。|分母越大，整个数越小。|极限看越来越接近谁，不要求真的到达。',
+22:'sin x / x|cos x / 1|1|x 趋向 0，直接代入是 0/0。|此处满足洛必达条件，分子分母各求导。|再代入 0，cos 0 等于 1。普通分式不能随便这样算。',
+35:'2x|底 1 × 高 2 ÷ 2|1|看 0 到 1 之间直线下方的面积。|这是一块三角形。|积分得到常数 1，接求导就能归零。',
+36:'x³|−1/4 + 1/4|0|在 −1 到 1 上，左右图形上下相反。|横轴下方面积算负，上方算正。|两块抵消。零点有不可积奇点时不能套用。',
+40:'x³|3x²|6x|连做两次求导。|第一次把 3 拉下来。|第二次再乘 2，次数再降一次。',
+41:'2 格 / 秒|速度 × ½|1 格 / 秒|假设原速度为每秒两格。|进入前方的减速区。|速度减半，同类效果不重复。',
+42:'1450|1450 − 100|1350|前排挡住敌人。|假设受到 100 点伤害。|还可以吸收 1350 点。',
+43:'ϟ 100|18 秒　+50|ϟ 150|记下余额。|等一次生产。|活得越久，累计越多。',
+44:'x²　x³　x|同时求导|2x　3x²　1|上中下三行各有目标。|每行各打一发。|每一个式子独立降阶。',
+45:'40 / 100|+60|100 / 100|旁边的植物受伤了。|每轮恢复 60。|不能超过原耐久。',
+46:'等待 4 秒|4 ÷ 2|等待 2 秒|观察左右的攻击植物。|冷却速度翻倍。|生长和产能不受影响。',
+47:'第 4 格|向右推 1.5 格|第 5.5 格|盯住同行最前方的普通敌人。|把它推离原点。|遇到后方敌人会提前停下。',
+48:'x　x²　x³|同行三个目标|1　2x　3x²|选中同一行前三只。|每只各求一次导。|每只只降一次。',
+49:'投入 50|8 秒后获得 75|净赚 25|先付出种植费用。|倒计时结束后消失。|到账减去投入就是收益。',
+50:'x⁴|4x³ → 12x² → 24x|24|准备四次求导。|次数依次乘下来。|第四次留下 4×3×2×1。',
+51:'1，4，9，16|4−1，9−4，16−9|3，5，7|这是从 1 开始的平方数。|每次用后一项减前一项。|平方数列变成等差数列。',
+52:'2，4，8|4−2×2，8−2×4|0，0|后一项是前面的两倍。|先把前一项乘 2，再相减。|增长的部分被消掉。',
+53:'−1，1，−1|−1+1，1−1|0，0|相邻两项互为相反数。|把相邻两项相加。|平移半个周期的正弦也能这样抵消。',
+54:'1/n|1/10，1/100，…|趋近 0|让 n 越来越大。|这些数越来越靠近零。|透镜自动识别这种趋势。',
+55:'1，4，9，16|3，5，7|2，2|从平方数列开始。|先做一轮相邻相减。|再减一次，留下常数列。',
+61:'x³+x²|[(x³+x²)−(−x³+x²)]/2|x³|把 x 换成 −x。|原式减掉换过的式子，偶次项抵消。|奇次项多出一倍，所以除以 2。',
+62:'x³+2x|3x³+2x − 3(x³+2x)|−4x|最高次数是 3。|求导乘 x，再减去三倍原式。|最高次项正好抵消。',
+81:'f(x) = eˣ|F(x,y) = eˣ|∂ᵧ F = 0|一元函数只有 x，不能直接沿 y 求导。|升维后多了一个可变的 y，但它不影响函数值。|固定 x，怎样改变 y 都一样，所以变化率是 0。',
+63:'x²y³|2x · y³|2xy³|沿 x 求导，把 y 当作固定数字。|只有 x 的次数掉下来，y³ 原样保留。|换成沿 y 求导，原式会得到 3x²y²。',
+64:'x²+y³|∂ₓ → 2x|∂ᵧ → 0|两个变量分开相加。|先沿 x，固定的 y³ 消失。|再沿 y，2x 也成了常数。',
+65:'x²+y²|x²+0²|x²|选 y=0，想象沿一条线切开曲面。|把每个 y 换成 0。|剩下一条熟悉的抛物线。',
+66:'x³−y³|x³−x³|0|只观察 x 和 y 相等的地方。|把所有 y 写成 x。|相同的两项相减归零。',
+67:'x²−y²|∂ₓₓ → 2　∂ᵧᵧ → −2|2 + (−2) = 0|想象一张马鞍形曲面。|沿两个方向各求两次导，得到相反的弯曲。|相加恰好为零，这叫调和。'}
+let lessonTimer,lessonState
+function teach(j,after='closePop()',caption='知道了',top='算符小课堂'){
+ clearTimeout(lessonTimer)
+ const [name,info,ex,cost,cd]=data[j]
+ lessonState={j,k:0,n:4};let test=j===0?[2,4,6]:j===63?['∂x','∂y','保留 ℝ²','降为一元']:j===65?['y=0','y=1','x=0','x=1']:[];let controls=test.length?'<div class=try8>试一试　'+test.map((v,i)=>btn(j===0?'3x'+sup(v):v,'tryLesson8('+(j===0?v:i)+')')).join('')+'</div>':''
+ pop(name,'<div class="tutorial8"><div id="frame8"></div>'+controls+'<div class="row center">'+btn('上一步','move8(-1)')+btn('重播','move8(0,true)')+btn('下一步','move8(1)')+'</div><p>'+info+'　ϟ '+cost+' · 冷却 '+cd+' 秒</p><details><summary>再看一个例子与公式</summary><p>'+ex+(j===0?'<br>D(axⁿ) = an xⁿ⁻¹　(n ≥ 1)<br>D(常数) = 0　·　D(sin x) = cos x<br>D(eˣ) = eˣ　·　D(ln x) = 1/x　(x > 0)<br>导数描述变化有多快。常数不变化，所以导数是零。':'')+'</p></details></div>',btn(caption,after,'gold'),top)
+ move8(0,true)
 }
-function readPack(j){pop(data[j][0],unit(j)+'<div class="example">'+data[j][2]+'</div><p>'+data[j][1]+'</p>',btn('返回','unlockPanel(draft.added)','gold'))}
+function move8(d,auto=false){
+ clearTimeout(lessonTimer)
+ if(!$('frame8'))return
+ let s=lessonState,k=s.k=d?Math.min(2,Math.max(0,s.k+d)):0,parts=lessons8[s.j].split('|')
+ let n=s.n
+ if(s.j===0)parts=['3x'+sup(n),'3 × '+n+' · x'+sup(n-1),3*n+'x'+sup(n-1),'右上角的 '+n+' 叫指数，表示 '+n+' 个 x 相乘。','把 '+n+' 拉下来乘前面的 3，原次数减 1。','3 乘 '+n+' 得 '+(3*n)+'。再求导一次得到 '+(3*n*(n-1))+(n===2?'':'x'+sup(n-2))+'。']
+ if(s.j===63&&n===1)parts=['x²y³','x² · 3y²','3x²y²','沿 y 求导，把 x 当作固定数字。','把 y 的次数 3 拉下来，指数减 1。','x² 原样保留。换个方向再试试看。']
+ if(s.j===63&&n===2)parts=['ℝ² · x³y','ℝ² · x³','∂ᵧ(x³) = 0','固定 x，沿 y 求一次导。','看左上角，式子没有 y 了，但仍是二元函数。','再改变 y，数值不动，所以变化率为 0。']
+ if(s.j===63&&n===3)parts=['ℝ² · x³y','y = 1 → x³','D(x³) = 3x²','这次用截面刀，把 y 固定为 1。','ℝ² 消失了。现在只有一个可变的 x。','不能再沿 y 求导了，改用普通求导或 ∂x。']
+ if(s.j===65&&n<4)parts=['x²+y²',['x²+0²','x²+1²','0²+y²','1²+y²'][n],['x²','x²+1','y²','y²+1'][n],'固定一个变量，只观察这条线上的值。','把这个字母换成选中的数字。',n>=2?'只剩 y 了。战斗中会将它重新命名为 x。':'剩下的式子可以用普通求导草处理。']
+ let formula=parts[k]
+ if(!s.j)formula=['3x<sup>'+n+'</sup>','<span class="drop8">'+n+'</span> × 3x<sup>'+n+'−1</sup>','<strong>'+3*n+'</strong>x'+(n===2?'':'<sup>'+(n-1)+'</sup>')][k]
+ $('frame8').innerHTML='<small>第 '+(k+1)+' 步 / 3　·　'+parts[0]+'</small><div class="eq8" style="font-size:'+Math.min(4.6,49/parts[k].length)+'cqw">'+formula+'</div><div>'+parts[k+3]+'</div>'
+ if(auto&&k<2)lessonTimer=setTimeout(()=>move8(1,true),2600)
+}
+function packLesson(j){
+ if(!save.seen.includes(j)){save.seen.push(j);keep()}
+ let n=draft.added.indexOf(j)+1,last=n>=draft.added.length
+ teach(j,last?'closePop()':'packLesson('+draft.added[n]+')',last?'开始选卡':'下一株 →','新算符　'+n+' / '+draft.added.length)
+}
+
+function tryLesson8(n){lessonState.n=n;move8(0,true)}
+
+
+
+
 function researchCard(j){
  if(owned().includes(j)||!research.includes(j))return detail(j)
  const cost=price7(j)
@@ -743,7 +926,7 @@ function researchCard(j){
 }
 function study(j){
  if(owned().includes(j)||!research.includes(j)||points()<price7(j))return
- save.research.push(j);save.seen.push(j);keep();chime([440,659,880]);library(backToDraft);toast('研究成功 · '+data[j][0])
+ save.research.push(j);save.seen.push(j);keep();chime([440,659,880]);library(backToDraft);toast('研究成功 · '+data[j][0]);teach(j)
 }
 let backToDraft=false
 function library(back=false){
@@ -752,6 +935,7 @@ function library(back=false){
 }
 // The same seed is used by scouting and deployment. No random rerolls after preview.
 function decorate(i,x,seed){
+ if(i>=30)return waves8(i,x,seed)
  let a=x?raidEvents(i):waves(i)
  if(i===7&&!x)a='3L 23 4L 3E 2L 45 3L 2B 4L 35 2L 4E 3L 24 4L 3B 2L 4L'.split(' ').map(([r,c],k)=>({at:k*4.9,r:+r-1,n:c==='L'?3:+c||1,kind:({L:14,B:13,E:12})[c]}))
  let counts={}
@@ -763,8 +947,12 @@ function decorate(i,x,seed){
  return list.sort((a,b)=>a.at-b.at)
 }
 function specimen({terms,mate,r=2,n,kind,idx=0,variant=0,raid=false,level=lv}){
- let boss=[11,16,25,26,31,39,60].includes(kind),a=kind?1:1+(variant*5+idx*3+level)%9
- let e={r,n,kind,raid,a,boss,den:1n,base:kind===13?2+idx%3:0,log:kind===14,layers:kind===16?raid?4:3:[12,13,15].includes(kind)?1:0,regen:20,b:kind===11?raid?6:3:0,terms:kind===11?[[1n,20],[5n,10],[100n,0]]:[[BigInt(a),n]],v:boss?.102:n===0?.29:.20+Math.min(level,4)*.009,bite:0,stage:0,steps:0,freq:1,fast:0,factor:1n}
+ let boss=[11,16,25,26,31,39,60,80].includes(kind),a=kind?1:1+(variant*5+idx*3+level)%9
+ let e={dim:1,r,n,kind,raid,a,boss,den:1n,base:kind===13?2+idx%3:0,log:kind===14,layers:kind===16?raid?4:3:[12,13,15].includes(kind)?1:0,regen:20,b:kind===11?raid?6:3:0,terms:kind===11?[[1n,20],[5n,10],[100n,0]]:[[BigInt(a),n]],v:boss?.102:n===0?.29:.20+Math.min(level,4)*.009,bite:0,stage:0,steps:0,freq:1,fast:0,factor:1n}
+ if(kind>=75){
+  e.surface=kind===80;e.boss=e.surface;e.v=(e.boss?.078:.163+idx%4*.012)*(raid?1.2:1)
+  plane8(e,shape8(kind,e.boss?0:idx),true);return e
+ }
  if(!kind&&level>=2&&n>=2&&idx%3!==1){
   let m=variant%n,b=BigInt(1+variant%5)
   e.terms.push([idx%2?-b:b,m])
@@ -806,25 +994,26 @@ function specimen({terms,mate,r=2,n,kind,idx=0,variant=0,raid=false,level=lv}){
  return e
 }
 
-migrate7()
+migrate8();migrate7()
 
 const mission=(i,x)=>(x?'X':'')+num(i)
-const indexOfChapter=i=>Math.floor(i/5)
+const indexOfChapter=i=>ofLevel(i).id
 const cap=(i,x)=>x?raids[indexOfChapter(i)][1]:Math.min(12,caps[i]+(i>=5?1:0))
 let draft
 function redeem(){
- pop('兑换码',save.full?'<p>所有主线、突袭和植物均已解锁。</p>':'<p>输入兑换码，保留已有战绩。</p><form onsubmit="event.preventDefault();applyCode()"><input id="coupon" autocomplete="off" maxlength="32" placeholder="输入兑换码"><p id="errorCode"></p></form>',btn('关闭','closePop()')+(save.full?'':btn('确认兑换','applyCode()','gold')),'知识库　/　权限')
+ pop('兑换码',save.full?'<p>所有主线、支线、突袭和植物均已解锁。</p>':'<p>输入兑换码，保留已有战绩。</p><form onsubmit="event.preventDefault();applyCode()"><input id="coupon" autocomplete="off" maxlength="32" placeholder="输入兑换码"><p id="errorCode"></p></form>',btn('关闭','closePop()')+(save.full?'':btn('确认兑换','applyCode()','gold')),'知识库　/　权限')
  $('coupon')?.focus()
 }
 function applyCode(){
  if($('coupon').value.trim()!=='Xtcy'){$('errorCode').textContent='兑换码无效，请检查大小写。';return}
  save.full=true;keep();home();chime([392,523,659,1046])
- pop('全部解锁','<p>30 关主线、6 场突袭与 33 张植物卡均已开放。<br>通关星标和成就仍需亲自获得。</p>',btn('查看知识库','library()','gold')+btn('主页','home()'))
+ pop('全部解锁','<p>32 关主线、5 关支线、7 场突袭与 39 张植物卡均已开放。<br>通关星标和成就仍需亲自获得。</p>',btn('查看知识库','library()','gold')+btn('主页','home()'))
 }
 
 
 
 function suggested(i,x){
+ if(i>=30)return (x?[0,1,63,64,65,66,67,4,5,19,20,35]:[0,63,1,67,66,64,65,4,3,2]).filter(j=>owned().includes(j)).slice(0,cap(i,x))
  let a=i<10?Array.from({length:[1,2,3,4,4,5,5,6,7,7][i]},(_,k)=>k):packs[i-10].slice()
  if(x)a=[[0,1,2,3,40,4],[0,1,2,3,4,5,6,40],[0,1,2,3,4,5,19,40,44],[0,1,2,3,4,5,19,20,21,22,44],[0,1,2,3,4,5,19,20,21,22,35,36],[0,1,3,4,5,19,20,22,51,52,53,54]][indexOfChapter(i)]
  else if(i===5)a=[0,1,3,4]
@@ -842,22 +1031,22 @@ function suggested(i,x){
  return [...new Set(a)].filter(j=>owned().includes(j)).slice(0,cap(i,x))
 }
 function enter(i,x=false){
- if(!openLevel(i,x))return toast(x?'先击败本章首领':i%5===3?'先通过本章任意一条支路':'请先通过 '+num(i%5===2?i-2:i-1))
+ if(!openLevel(i,x))return toast(x?'先击败本章首领':'请先通过 '+(ofLevel(i).edges[i-ofLevel(i).start].map(k=>num(k+ofLevel(i).start)).join(' 或 ')||num(ofLevel(i).requires)))
  let key=mission(i,x)
  let seed=Math.floor(Math.random()*120)
  draft={seed,i,x,key,deck:(save.builds[key]||[]).filter(j=>owned().includes(j)).slice(0,cap(i,x)),events:decorate(i,x,seed)}
  choose()
  if(!save.seen.includes(0)){save.seen.push(0);keep();rewardCard(0);return}
- draft.added=owned().filter(j=>!save.seen.includes(j))
+ draft.added=owned().filter(j=>!save.seen.includes(j)&&(![51,52,53,54].includes(j)||ofLevel(i).side)&&(!(j>=63&&j<=67)||ofLevel(i).id===6))
  if(!save.full&&draft.added.length){
-  save.seen.push(...draft.added);keep();unlockPanel(draft.added)
+  packLesson(draft.added[0])
  }
 }
 function rewardCard(j){
  if(!save.seen.includes(j))save.seen.push(j)
  if(!save.learned.includes(j))save.learned.push(j)
  keep()
- pop(data[j][0],unit(j)+'<div class="example">'+data[j][2]+'</div><p>'+data[j][1]+'<br>ϟ '+data[j][3]+'　·　冷却 '+data[j][4]+' 秒</p>',btn('收录完成','closePop()','gold'),'知识库新增　/　'+owned().length+' 张')
+ teach(j,'closePop()','收录完成','新手课堂　/　第一株植物')
 }
 function toggleCard(j){
  let a=draft.deck
@@ -881,7 +1070,7 @@ function deploy(force=false){
  let {i,x,key,deck,events}=draft
  if(!deck.length)return toast('请先从知识库选择卡牌')
  if(!i&&!deck.includes(0))return toast('新手教程需要求导草')
- let tools=[...new Set(deck.map(modeOp).flatMap(j=>j===21?[70,71,72]:[j]))]
+ let tools=[...new Set(deck.map(modeOp).flatMap(j=>j===21?[70,71,72]:modes8[j]||[j]))]
  let missing=[]
  for(const v of events){
   const e=specimen(v)
@@ -904,15 +1093,15 @@ function warning(i){
 const sourceScript=document.currentScript?.textContent
 function saveCopy(){
  try{
- let html='<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>函数入侵 7.0.0</title><style id="gameTheme">'+document.querySelector('#gameTheme').textContent+'</style><body><div id="app"><div id="page"></div><div id="unlock" role="status" aria-live="polite"></div><div id="veil"></div><div id="toast" class="pill"></div></div><scr'+'ipt>'+sourceScript+'<\/script></body></html>'
+ let html='<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>函数入侵 8.1.0</title><style id="gameTheme">'+document.querySelector('#gameTheme').textContent+'</style><body><div id="app"><div id="page"></div><div id="unlock" role="status" aria-live="polite"></div><div id="veil"></div><div id="toast" class="pill"></div></div><scr'+'ipt>'+sourceScript+'<\/script></body></html>'
  if(!sourceScript)throw Error()
- let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));link.download='Function-Invasion-7.0.0.html';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+ let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));link.download='Function-Invasion-8.1.0.html';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
  }catch{toast('当前窗口不支持下载，请在页面内游玩')}
 }
 const exercises=[
  ['对数与幂',14,3,0],['局部展开',14,2,1],['分式岔路',14,1,3],['三项真数',14,4,4],
  ['奇偶分解',24,1,1],['叠加正弦',23,1,2],['双重降阶',0,8,3],['指数变换',12,1,0],
- ['消失的面积',38,7,0],['未定式',29,1,3],['等比偏置',58,3,2],['交错偏置',59,1,2],['倒数与差分',56,1,2],['自由振荡',32,1,3]
+ ['消失的面积',38,7,0],['未定式',29,1,3],['等比偏置',58,3,2],['交错偏置',59,1,2],['倒数与差分',56,1,2],['自由振荡',32,1,3],[ '双幂实验',75,1,3],['分离式',76,1,2],['耦合式',77,1,0],['镜像式',78,1,1],['调和曲面',79,1,1]
 ]
 let trial
 save.records??={}
@@ -944,25 +1133,25 @@ function tryOp(j){
 function renderLab(){
  let {history:h,k,title}=trial,e=h.at(-1).e,done=e.zero
  let routes=save.routes[k]||[],quest=k<0?'战前试算，不影响战场':'不同起手 '+routes.length+' / 3　'+(routes.length>=3?'✦ 已获得灵感':'集齐奖励 1 ✦')
- const path=h.map(({e,j},i)=>(i?'<small>'+(j===19?'≈ ':'')+opName(j)+' → </small>':'')+'<b>'+fmt(e)+'</b>').join('')
+ const path=h.map(({e,j},i)=>(i?'<small>'+(j===19?'≈ ':'')+opName(j)+' → </small>':'')+'<b>'+display81(e)+'</b>').join('')
  const list=exercises.map(([name],i)=>'<button onclick="lab('+i+')" class="'+(i===k?'sel7':'')+'"><span>'+String(i+1).padStart(2,'0')+'　'+name+'</span><small>'+(save.records[i]?(save.routes[i]?.length>=3?'✦ ':'')+save.records[i]+' 步':'—')+'</small></button>').join('')
- pop('推演台','<div class="lab7"><nav>'+list+'</nav><section><small>'+title+'　/　'+(h.length-1)+' 步　·　'+quest+'</small><div class="path7">'+path+'</div><h2>'+fmt(e)+'</h2>'+(done?'<div class="solved7">✦　归零成功<p>'+(k<0?'回到选卡页，把解法带进战斗。':'已成功的起手　'+routes.map(opName).join('　'))+'</p>'+btn('下一题','lab('+((k+1)%exercises.length)+')','gold')+'</div>':'<p>'+note7(e)+'</p><div class="steps7">'+makeButtons(e,null,'tryOp')+'</div>')+'</section></div>',btn('重置','trial.history.length=1;renderLab()')+btn('撤销','if(trial.history.length>1)trial.history.pop();renderLab()')+btn('返回','closePop()','gold'),'自由演算　/　全算符试用　·　换起手集齐三解')
+ pop('推演台','<div class="lab7"><nav>'+list+'</nav><section><small>'+title+'　/　'+(h.length-1)+' 步　·　'+quest+'</small><div class="path7">'+path+'</div><h2>'+display81(e)+'</h2>'+(done?'<div class="solved7">✦　归零成功<p>'+(k<0?'回到选卡页，把解法带进战斗。':'已成功的起手　'+routes.map(opName).join('　'))+'</p>'+btn('下一题','lab('+((k+1)%exercises.length)+')','gold')+'</div>':'<p>'+note7(e)+'</p><div class="steps7">'+makeButtons(e,null,'tryOp')+'</div>')+'</section></div>',btn('重置','trial.history.length=1;renderLab()')+btn('撤销','if(trial.history.length>1)trial.history.pop();renderLab()')+btn('返回','closePop()','gold'),'自由演算　/　全算符试用　·　换起手集齐三解')
  $('veil').firstChild.classList.add('labPanel')
  let nav=$('veil').querySelector('nav');if(k>6)nav.scrollTop=(k-5)*nav.scrollHeight/exercises.length
  let line=$('veil').querySelector('.path7');line.scrollLeft=line.scrollWidth
 }
 function preview(){
  let list=draft.events.map(v=>specimen(v))
- let rows=range(5,r=>'<div class="forecast"><b>'+(r+1)+' 行</b><section>'+list.map((e,k)=>e.r===r?'<button onclick="lab(0,specimen(draft.events['+k+']))" class="'+(e.boss?'foeboss':'')+'"><small>'+Math.floor(draft.events[k].at)+'s</small>'+fmt(e)+'</button>':'').join('')+'</section></div>')
+ let rows=range(5,r=>'<div class="forecast"><b>'+(r+1)+' 行</b><section>'+list.map((e,k)=>e.r===r?'<button onclick="lab(0,specimen(draft.events['+k+']))" class="'+(e.boss?'foeboss':'')+'"><small>'+Math.floor(draft.events[k].at)+'s</small>'+display81(e)+'</button>':'').join('')+'</section></div>')
  pop('行进预报','<p>从左至右按登场时间排列。点任意表达式试算，不消耗资源。未计首领召唤。</p><div class="rows7">'+rows+'</div>',btn('返回选卡','closePop()','gold'),draft.key+'　/　'+list.length+' 只来敌')
  $('veil').firstChild.classList.add('labPanel')
 }
 function home(){
- let next=nextMission(),clear=next<0;if(clear)next=29
- let progress=save.done.length
- show(`<div class="hub7"><header>${icon('leaf')}<b>函数入侵</b><small>v7.0.0</small><div class="sp"></div>${btn(icon('book')+' 图鉴','book(0)')}${btn(icon('cup')+' 成就','awards()')}${btn('操作说明','help()')}${volBtn()}</header>
+ let next=nextMission(),clear=next<0;if(clear)next=36
+ let progress=mainCount()
+ show(`<div class="hub7"><header>${icon('leaf')}<b>函数入侵</b><small>v8.1.0</small><div class="sp"></div>${btn(icon('book')+' 图鉴','book(0)')}${btn(icon('cup')+' 成就','awards()')}${btn('操作说明','help()')}${volBtn()}</header>
  <div class="spread"><div class="folio">
- <small>FUNCTION　INVASION</small><h1>函数入侵</h1><p>第七版　 /　 多解之境</p>
+ <small>FUNCTION　INVASION</small><h1>函数入侵</h1><p>第八版　 /　 双变量之城</p>
  <button class="labBadge" onclick="lab(1)">
  <svg viewBox="0 0 300 185"><defs><pattern id="mesh7" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="#85efe51a" fill="none"/></pattern></defs>
  <rect x="6" y="0" width="288" height="180" fill="url(#mesh7)"/>
@@ -972,42 +1161,42 @@ function home(){
  <circle cx="150" cy="154" fill="#fff3cc" r="4"/>
  <text x="150" y="44" text-anchor="middle" fill="#d7faf5" font-family="Georgia" font-style="italic" font-size="25">ln(1+x²)</text>
  </svg><span>推演台　<small>${Object.keys(save.records).length} / ${exercises.length}</small>　↗</span></button>
- <div class="journey"><b>战役　${progress} / 30</b><small>突袭　${save.raids.length} / 6</small></div>
- <div class="bar7"><div style="width:${progress*100/30}%"></div></div>
+ <div class="journey"><b>战役　${progress} / 32</b><small>突袭　${save.raids.length} / 7</small></div>
+ <div class="bar7"><div style="width:${progress*100/32}%"></div></div>
  ${btn((clear?'重温终章':progress?'继续':'新手教程')+'　'+num(next)+'　▶','enter('+next+')','gold')}
- </div><div class="lands7">${world.map((w,i)=>{
- let count=save.done.filter(k=>indexOfChapter(k)===i).length
- return `<button class="landCard ${openLevel(i*5)?'':'future7'}" onclick="map(${i})">${scene(i)}<div class="num7">0${i+1}</div><span class="badge7">${count===5?'✓ ':''}${count} / 5</span><div class="landTitle"><b>${w}</b><small>${['常数 · 幂 · 混合多项式','指数 · 对数 · 嵌套','相位 · 叠加 · 近似','分式 · 收敛 · 未定式','面积 · 对称 · 升阶','差分 · 移位 · 递推'][i]}</small></div></button>`
- }).join('')}</div></div>
- <div class="base7">${btn('知识库　'+owned().length+' / 33　　✦ '+points()+' 灵感','library()')}<small>支路二选一即可推进，双线加成可叠加</small><div class="sp"></div>${btn('兑换码','redeem()')+btn('保存离线版','saveCopy()')}</div></div>`,'home')
+ </div>${atlas8(false)}</div>
+
+
+
+ <div class="base7">${btn('知识库　'+owned().length+' / 39　　✦ '+points()+' 灵感','library()')}<small>支路二选一即可推进，双线加成可叠加</small><div class="sp"></div>${btn('兑换码','redeem()')+btn('保存离线版','saveCopy()')}</div></div>`,'home');focus8(ofLevel(next).id)
 }
-function map(n){
- let s=n*5
- let pins=[[10,28],[35,17],[35,39],[60,28],[85,28]]
- show(nav(world[n],btn('知识库　✦ '+points(),'library()')+btn('推演台','lab()'))+`<div class="map route7">${scene(n)}
- <div class="routeinfo">第 0${n+1} 章　·　${openLevel(s)?'两条支路任选其一，打通两条可叠加奖励':'通过 '+num(s-1)+' 后开放'}</div>
- <button class="raidpin ${openLevel(s+4,true)?'':'muted'}" onclick="enter(${s+4},true)">X${n+1}-5　${raids[n][0]}<small>${openLevel(s+4,true)?'突袭　'+raids[n][1]+' 槽':'击败本章首领解锁'}</small>${rankBadge(s+4,true)}</button>
- <div class="mapline">${svg('<path d="M10 28L35 17L60 28L35 39Z M60 28H85" stroke="#0d2039ab" stroke-width="1.6" fill="none"/><path d="M10 28L35 17L60 28L35 39Z M60 28H85" stroke="#ffdf92" stroke-width=".45" stroke-dasharray=".6 1.3" fill="none"/>','0 0 100 55')}</div>
- ${range(5,k=>{
- let i=s+k
- return `<button class="stop7 ${openLevel(i)?'':'muted'} ${passed(i)?'won7':''}" style="left:${pins[k][0]}%;top:${pins[k][1]}cqw" onclick="enter(${i})">${unit([8,1,9,3,11,12,13,14,15,16,23,18,34,19,25,27,21,29,22,31,35,37,36,38,39,56,51,52,53,60][i])}<b>${num(i)}　${names[i]}</b><small>${!openLevel(i)?'未开放':k===1?'开局 +75 数能':k===2?'种植冷却 −18%':k===4?'首领 · ✦ 2':'首通 · ✦ 1'}</small>${rankBadge(i)}</button>`
- })}</div>`,'map')
-}
+
+
+
+
+
+
+
+
+
+
+
+
 function help(){
- pop('多解之境','<p>章节中间任选一条支路就能前进。两条都过，本章后两关和突袭获得两种加成。首通攒灵感。推演台同一题用三种不同起手归零也能拿灵感，在知识库里自由研究。</p><p>选卡时点「逐行试算」查看每只来敌。战场从右向左，点卡再点格部署。每 6 秒获得 25 数能。金盾每行一次，首领只会被击退。</p><p>取消选卡，再点敌人可暂停试算。第二关起能花墨水手写算符。让不同运算接力可回墨。合项可把邻近的两只敌人相加或相减。中场任选一种临时规则。</p><p>1–9、0、−、= 选卡，Delete 移除返还一半费用，空格开战或暂停。进度保存在当前浏览器。</p>',btn('明白了','closePop()','gold'))
+ pop('双变量之城','<p>主线通过 5-5 进入双变量之城，4-5 开放群岛支线。图鉴里点植物看分步演示。已种下的偏导花和截面刀可点击切换方向。</p><p>章节中间任选一条支路就能前进。两条都过，本章从第 4 关到突袭都获得两种加成。首通攒灵感。推演台同一题用三种不同起手归零也能拿灵感，在知识库里自由研究。</p><p>选卡时点「逐行试算」查看每只来敌。战场从右向左，点卡再点格部署。每 6 秒获得 25 数能。金盾每行一次，首领只会被击退。</p><p>取消选卡，再点敌人可暂停试算。第二关起能花墨水手写算符。让不同运算接力可回墨。合项可把邻近的两只敌人相加或相减。中场任选一种临时规则。</p><p>1–9、0、−、= 选卡，Delete 移除返还一半费用，空格开战或暂停。进度保存在当前浏览器。</p>',btn('明白了','closePop()','gold'))
 }
 
 
 
 
-const num=i=>`${Math.floor(i/5)+1}-${i%5+1}`
+const num=i=>{let c=ofLevel(i);return c?c.code+'-'+(i-c.start+1):'起点'}
 
 
 function book(tab){
-let sets=[data.map((v,i)=>i).filter(isPlant),data.map((v,i)=>i).filter(i=>!isPlant(i)&&i<17),[23,24,34,32,25,26],[27,28,33,29,30,31],[37,38,39],[56,57,58,59,60]]
-show(`<div class="home">${nav('生物图鉴')}<div class="row tabs">${['植物','庭院与温室','三角迷宫','极限深渊','积分圣殿','无穷数列'].map((s,i)=>btn(s+' '+sets[i].length,`book(${i})`,tab===i?'gold':'paper')).join('')}<small class="sp">点击查看运算规则</small></div><div class="deck">${sets[tab].map(j=>`<button class="entry" onclick="detail(${j})">${unit(j)}<h3>${data[j][0]}</h3><small>${(isPlant(j)?(source7(j)):num(unlocks.findIndex(u=>u.includes(j))))}　${(isPlant(j)?owned().includes(j):save.seen.includes(j))?'已发现':'预览'}</small></button>`).join('')}</div></div>`,'book')}
+let sets=[cards7,data.map((v,i)=>i).filter(i=>!isPlant(i)&&i<17),[23,24,34,32,25,26],[27,28,33,29,30,31],[37,38,39],[56,57,58,59,60],[75,76,77,78,79,80]]
+show(`<div class="home">${nav('生物图鉴')}<div class="row tabs">${['植物','庭院与温室','三角迷宫','极限深渊','积分圣殿','S1 数列','双变量'].map((s,i)=>btn(s+' '+sets[i].length,`book(${i})`,tab===i?'gold':'paper')).join('')}<small class="sp">点击查看运算规则</small></div><div class="deck">${sets[tab].map(j=>`<button class="entry" onclick="detail(${j})">${unit(j)}<h3>${data[j][0]}</h3><small>${(isPlant(j)?(source7(j)):num(unlocks.findIndex(u=>u.includes(j))))}　${(isPlant(j)?owned().includes(j):save.seen.includes(j))?'已发现':'预览'}</small></button>`).join('')}</div></div>`,'book')}
 
-const goals=()=>[['初次归零','消灭 1 只敌人',save.kills,1,'0'],['百次归零','消灭 100 只敌人',save.kills,100,'Σ'],['分子开花','养成 1 株三阶花',save.ripe,1,'d³'],['完好如初','满耐久完成一关',save.perfect,1,'♥'],['巨人倒下','完成 1-5',+save.done.includes(4),1,'xⁿ'],['剥去外壳','取对数 10 次',save.peels,10,'ln'],['根号妙手','成功开方 3 次',save.roots,3,'√'],['温室守卫','完成 2-5',+save.done.includes(9),1,'e'],['花园学者','发现 17 种角色',save.seen.length,17,'ƒ'],['双园通关','通过前两章',save.done.filter(i=>i<10).length,10,'★'],['打破循环','反三角还原 5 次',save.inv,5,'π'],['双子同落','击败轮回双子',save.twins,1,'☯'],['收敛','使用极限 3 次',save.limits,3,'∞'],['深渊之光','击败深渊之眼',save.abyss,1,'◉'],['正负相抵','对称积分归零 8 次',save.mirror||0,8,'±'],['圣殿回声','通过 5-5',+save.done.includes(24),1,'∫'],['迎战突袭','击破任一突袭',save.raids.length,1,'X'],['五重极限','通过五次不同的突袭',save.raids.length,5,'X⁵'],['无懈可击','获得首次完美通关',+Object.values(save.grades||{}).includes(3),1,'✦'],['数列破译','完成 6-5',+passed(29),1,'Δ'],['极夜之星','完成 X6-5',+save.raids.includes(29),1,'∞'],['全章通关','完成全部 30 关',save.done.length,30,'★'],['一题三解','同一题用三种起手归零',discovery(),1,'≡'],['多解之境','推演台完成 6 题',Object.keys(save.records).length,6,'∴'],['并肩作战','完成 25 次算符接力',save.links||0,25,'∘'],['手写证明','在战斗中手写 8 次算符',save.written||0,8,'✎'],['奇偶分离','投影 10 次',save.lenses||0,10,'P'],['同类相消','跨行或同行合项 5 次',save.merged||0,5,'±'],['自选课题','研究 3 张植物卡',save.research.length,3,'✦']]
+const goals=()=>[['初次归零','消灭 1 只敌人',save.kills,1,'0'],['百次归零','消灭 100 只敌人',save.kills,100,'Σ'],['分子开花','养成 1 株三阶花',save.ripe,1,'d³'],['完好如初','满耐久完成一关',save.perfect,1,'♥'],['巨人倒下','完成 1-5',+save.done.includes(4),1,'xⁿ'],['剥去外壳','取对数 10 次',save.peels,10,'ln'],['根号妙手','成功开方 3 次',save.roots,3,'√'],['温室守卫','完成 2-5',+save.done.includes(9),1,'e'],['花园学者','发现 17 种角色',save.seen.length,17,'ƒ'],['双园通关','通过前两章',save.done.filter(i=>i<10).length,10,'★'],['打破循环','反三角还原 5 次',save.inv,5,'π'],['双子同落','击败轮回双子',save.twins,1,'☯'],['收敛','使用极限 3 次',save.limits,3,'∞'],['深渊之光','击败深渊之眼',save.abyss,1,'◉'],['正负相抵','对称积分归零 8 次',save.mirror||0,8,'±'],['圣殿回声','通过 5-5',+save.done.includes(24),1,'∫'],['迎战突袭','击破任一突袭',save.raids.length,1,'X'],['五重极限','通过五次不同的突袭',save.raids.length,5,'X⁵'],['无懈可击','获得首次完美通关',+Object.values(save.grades||{}).includes(3),1,'✦'],['数列破译','完成 S1-5',+passed(29),1,'Δ'],['极夜之星','完成 XS1-5',+save.raids.includes(29),1,'∞'],['主线通关','完成 32 关主线',mainCount(),32,'★'],['一题三解','同一题用三种起手归零',discovery(),1,'≡'],['多解之境','推演台完成 6 题',Object.keys(save.records).length,6,'∴'],['并肩作战','完成 25 次算符接力',save.links||0,25,'∘'],['手写证明','在战斗中手写 8 次算符',save.written||0,8,'✎'],['奇偶分离','投影 10 次',save.lenses||0,10,'P'],['同类相消','跨行或同行合项 5 次',save.merged||0,5,'±'],['自选课题','研究 3 张植物卡',save.research.length,3,'✦']]
 save.grades??={}
 const grades=['','通关','无伤通关','完美通关']
 const rankBadge=(i,x=false)=>{let v=save.grades[mission(i,x)];return v?'<span class="ranktag">'+'★'.repeat(v)+' '+grades[v]+'</span>':''}
@@ -1033,12 +1222,12 @@ function arrival(e){
  let g=game
  if(g.introduced)return
  g.introduced=true
- let c=indexOfChapter(lv),accent=g.raid?'#ff836f':['#ffcf71','#e59cff','#92f6e0','#83cfff','#ffbb72','#9cfff2'][c]
+ let c=indexOfChapter(lv),accent=g.raid?'#ff836f':['#ffcf71','#e59cff','#92f6e0','#83cfff','#ffbb72','#9cfff2','#85ffe1'][c]
  let name=e.twin?'轮回双子':data[e.kind][0]
- let clue=['击穿 '+e.b+' 层盾，留意 15、10、5 次时的增援','用 ln 连续剥离 '+e.layers+' 层指数，阻止外壳再生','击破双盾，在 12 秒内让两只同时归零','用洛必达连续化简，或取正无穷极限','首领每 '+(g.raid?4:6)+' 秒施放积分，16、8 次时召唤援军','差分 → 两次移位消元 → 收敛，或改用半周叠加与倒数'][c]
+ let clue=['击穿 '+e.b+' 层盾，留意 15、10、5 次时的增援','用 ln 连续剥离 '+e.layers+' 层指数，阻止外壳再生','击破双盾，在 12 秒内让两只同时归零','用洛必达连续化简，或取正无穷极限','首领每 '+(g.raid?4:6)+' 秒施放积分，16、8 次时召唤援军','差分 → 两次移位消元 → 收敛，或改用半周叠加与倒数','四幕归零 · 混合幂、调和、镜像、直线'][c]
  let veil=$('veil')
- veil.innerHTML='<div class="arrival" style="--accent:'+accent+';--aura:'+accent+'30"><em>'+['Σ','eˣ','sin','lim','∫','Δ'][c]+'</em><em>'+['D³','ln','cos','∞','dx','∞'][c]+'</em><small>◆　'+mission(lv,g.raid)+'　 /　'+(g.raid?'突袭首领':'首领降临')+'　◆</small><h2>'+name+'</h2><strong>'+(e.twin?'sin x　×　cos x':fmt(e))+'</strong><p>'+clue+'</p></div>'
- let panel=veil.firstChild
+ veil.innerHTML='<div class="arrival" style="--accent:'+accent+';--aura:'+accent+'30"><em>'+['Σ','eˣ','sin','lim','∫','Δ','∂'][c]+'</em><em>'+['D³','ln','cos','∞','dx','∞','∇²'][c]+'</em><small>◆　'+mission(lv,g.raid)+'　 /　'+(g.raid?'突袭首领':'首领降临')+'　◆</small><h2>'+name+'</h2><strong>'+(e.twin?'sin x　×　cos x':fmt(e))+'</strong><p>'+clue+'</p></div>'
+ let panel=veil.firstChild;if(e.surface)panel.insertAdjacentHTML("afterbegin",surface8())
  function dismiss(){
  veil.removeEventListener('click',dismiss)
  if(veil.firstChild===panel)veil.replaceChildren()
@@ -1052,14 +1241,14 @@ function victory(g,c,key,fresh,reward,actions,prev){
  let stars=range(3,i=>'<i class="'+(i<v?'won':'')+'" style="animation-delay:'+(i*.18+.1)+'s">'+(i<v?'★':'☆')+'</i>')
  let loot=''
  let spark=range(v*10,i=>'<i style="left:'+((i*37)%100)+'%;animation-delay:'+((i*17)%14/10)+'s;font-size:'+(i%3*.38+.6)+'cqw">✦</i>')
- let note='接力 '+g.links+' 次　·　'+(g.rule!=null?policies[g.rule][1]+'　·　':'')+(g.gain?'首通 +'+g.gain+' ✦　':'')+'持有 '+points()+' ✦'+(!g.raid&&[1,2].includes(lv%5)?'<br>'+routeNote(lv):'')
+ let note='接力 '+g.links+' 次　·　'+(g.rule!=null?policies[g.rule][1]+'　·　':'')+(g.gain?'首通 +'+g.gain+' ✦　':'')+'持有 '+points()+' ✦'+(!g.raid&&[1,2].includes(lv-ofLevel(lv).start)?'<br>'+routeNote(lv):'')
  let best=prev&&v>prev?'刷新最佳评价':prev>v?'历史最佳 · '+grades[prev]:['','一星','二星','三星'][v]
  $('page').classList.add('paused')
- $('veil').innerHTML='<div class="verdict '+(g.raid?'raidwin':'')+'"><div class="confetti">'+spark+'</div><small>'+key+'　 /　'+(g.raid?'突袭击破':lv%5===4?'首领已归零':'原点守卫成功')+'　 /　'+(g.raid?raids[c][0]:names[lv])+'</small><div class="stars">'+stars+'</div><h2>'+grades[v]+'</h2><div class="record">'+best+'　·　'+(g.raid?'突袭 '+save.raids.length+' / 6':'主线 '+save.done.length+' / 30')+'</div><div class="stats"><div><span>原点耐久</span><b>'+g.hp+' / 3</b></div><div><span>小推车使用</span><b>'+g.wards.filter(z=>!z).length+' / 5</b></div><div><span>防守用时</span><b>'+Math.floor(g.t/60)+'′ '+String(Math.floor(g.t%60)).padStart(2,'0')+'″</b></div></div><p class="recordnote">'+note+'</p>'+loot+'<div class="row center">'+actions+'</div></div>'
+ $('veil').innerHTML='<div class="verdict '+(g.raid?'raidwin':'')+'"><div class="confetti">'+spark+'</div><small>'+key+'　 /　'+(g.raid?'突袭击破':isFinal(lv)?'首领已归零':'原点守卫成功')+'　 /　'+(g.raid?raids[c][0]:names[lv])+'</small><div class="stars">'+stars+'</div><h2>'+grades[v]+'</h2><div class="record">'+best+'　·　'+(g.raid?'突袭 '+save.raids.length+' / 7':c===5?'支线 '+chapters[5].levels.filter(passed).length+' / 5':'主线 '+mainCount()+' / 32')+'</div><div class="stats"><div><span>原点耐久</span><b>'+g.hp+' / 3</b></div><div><span>小推车使用</span><b>'+g.wards.filter(z=>!z).length+' / 5</b></div><div><span>防守用时</span><b>'+Math.floor(g.t/60)+'′ '+String(Math.floor(g.t%60)).padStart(2,'0')+'″</b></div></div><p class="recordnote">'+note+'</p>'+loot+'<div class="row center">'+actions+'</div></div>'
  for(let i=0;i<v;i++)tone([523,659,1047][i],[523,659,1047][i],.105,.55,'sine',.22+.18*i)
 }
 function awards(){show(`<div class="home">${nav('成就手册')}<div class="tabs"><b>已获得 ${goals().filter(g=>g[2]>=g[3]).length} / ${goals().length}</b>　·　保存在本机浏览器</div><div class="deck">${goals().map(([a,b,c,d,s])=>`<div class="entry ${c<d?'gray':''}"><i class="medal">${s}</i><h3>${a}</h3><small>${b}</small><small>${c>=d?'✓ 已获得':c+' / '+d}</small></div>`).join('')}</div></div>`,'awards')}
-function detail(j,fresh=false){let [name,info,example,cost,cd]=data[j];pop('',unit(j)+`<h2>${name}</h2><div class="example">${example}</div><p>${info}${isPlant(j)?`<br><b>ϟ ${cost} 数能　·　冷却 ${cd} 秒</b>`:''}</p>`,(fresh&&game.queue.length>1?btn('略过其余 '+game.queue.length+' 张','skipCards()','paper'):'')+btn(fresh?'知道了　→':'返回',fresh?`learn(${j})`:'closePop()','gold'),fresh?(isPlant(j)?'新植物解锁':'新敌人出现'):'花园图鉴')}
+function detail(j,fresh=false){if(isPlant(j))return teach(j,fresh?'learn('+j+')':'closePop()',fresh?'知道了':'返回');let [name,info,example,cost,cd]=data[j];pop('',unit(j)+`<h2>${name}</h2><div class="example">${example}</div><p>${info}${isPlant(j)?`<br><b>ϟ ${cost} 数能　·　冷却 ${cd} 秒</b>`:''}</p>`,(fresh&&game.queue.length>1?btn('略过其余 '+game.queue.length+' 张','skipCards()','paper'):'')+btn(fresh?'知道了　→':'返回',fresh?`learn(${j})`:'closePop()','gold'),fresh?(isPlant(j)?'新植物解锁':'新敌人出现'):'花园图鉴')}
 function skipCards(){for(let k of game.queue)if(!save.seen.includes(k))save.seen.push(k);game.queue=[];learn(game.current)}
 function learn(j){if(!save.seen.includes(j))save.seen.push(j);keep();intro()}
 function intro(){let j=game.current=game.queue.shift();if(j!=null)return detail(j,true)
@@ -1120,6 +1309,7 @@ function firstTerms(e){
  }).join('，')
 }
 function fmt(e){
+ if(e.xy)return print8(e.xy)
  if(e.dead||e.zero)return '0'
  if(e.seq)return seqName(e)
  if(e.gate)return '∫₀ˣ t'+sup(e.n)+' dt'
@@ -1151,8 +1341,30 @@ function canLimit(e,i){
  return i!==1&&(e.layers||e.gate||e.n>0)
 }
 const modeOp=j=>[40,44,48,50].includes(j)?0:j
+// Arity is independent of which letters remain after simplification.
+const cuts81=[65,66,69,73,74]
+const tag81=e=>e.dim===2&&!e.zero?'ℝ² · ':''
+const display81=e=>tag81(e)+fmt(e)
 function valid(e,j){
  if(e.dead||e.zero)return false
+ if(j===81)return e.dim!==2&&!e.boss&&!e.seq&&!e.b&&!limitForm(e)&&e.kind!==37
+ if(e.xy){
+  if(j===18)return true
+  if(cuts81.includes(j)){
+   const out=result8(e,j)
+   if(!out)return false
+   const probe={...e};plane8(probe,out,false)
+   return !probe.xy
+  }
+  let t=result8(e,j)
+  return !!t&&print8(t)!==print8(e.xy)
+ }
+ if(j===63)return !e.seq&&!limitForm(e)&&valid(e,0)
+ if(e.dim===2&&tool8.includes(j)){
+  if([68,64,65,66,74].includes(j))return true
+  if([69,73,67].includes(j))return polynomial(e)
+ }
+ if(tool8.includes(j))return false
  if(j===18)return true
  if(j===4)return canLog(e)
  if(j===20)return canInvert(e)
@@ -1293,10 +1505,21 @@ function applyStep(e,j){
  if(e.gate){e.gate=false;k--}
  while(k--){e.terms=D(e.terms);e.n=e.terms[0]?.[1]??-1;e.constant=null}
 }
-function solve(src,j){
+function stepCore(src,j){
  if(!valid(src,j))return null
  const e={...src}
- applyStep(e,j)
+ if(j===81){
+  e.liftName=e.j??e.kind??rank(e.n)
+  if(polynomial(e)&&e.den===1n){e.kind=75;plane8(e,e.terms.map(([a,m])=>term8(a,m)),true)}
+  else if(pureExp(e)){e.layers=0;plane8(e,[term8(1,0,0,'E')],true)}
+  else e.dim=2
+ }else if(e.xy)apply8(e,j)
+ else if(j===68||j===64)poly(e,[])
+ else if(cuts81.includes(j)){
+  e.dim=1
+  if(j===69||j===73)poly(e,[[sumAt(e.terms,j===73),0]],e.den)
+ }else if(j===67)poly(e,D(D(e.terms)),e.den)
+ else applyStep(e,j===63?0:j)
  if(e.n<0){
   if(src.seq&&src.boss&&src.stage<3){
    const stage=src.stage+1
@@ -1372,21 +1595,160 @@ function rootPair(e){
  let u=BigInt(Math.round(Math.sqrt(Number(a)))),v=BigInt(Math.round(Math.sqrt(Number(d))))
  if(u*u===a&&v*v===d)return [u,v]
 }
-const operations=[0,3,4,5,6,17,19,20,22,35,36,51,52,53,54,55,61,62,70,71,72]
-const opName=j=>j>=70?['lim₀⁺','lim∞','lim₁'][j-70]:symbols[j]
-const opCard=j=>j>=70?21:j
+// A term is a coefficient, two powers and an optional analytic factor.
+// Keep immutable products and normalize sums after each operator.
+const term8=(a,x=0,y=0,f='')=>[BigInt(a),x,y,f]
+function collect8(list){
+ let m=new Map
+ for(let [a,x,y,f] of list){
+  let key=[x,y,f].join(':')
+  m.set(key,term8(a+(m.get(key)?.[0]||0n),x,y,f))
+ }
+ return [...m.values()].filter(t=>t[0]).sort((a,b)=>b[1]-a[1]||b[2]-a[2])
+}
+const analytic8={E:'eˣ',C:'cos y',S:'sin y',EC:'eˣcos y',ES:'eˣsin y',A:'sin(x−y)',B:'cos(x−y)'}
+function print8(ts){
+ const pow=(v,n)=>!n?'':v+(n===1?'':sup(n))
+ return ts.map(([a,x,y,f],i)=>{
+ let v=a<0n?-a:a,p=pow('x',x)+pow('y',y)+(analytic8[f]||'')
+ return (a<0n?'−':i?'+':'')+(p&&v===1n?'':v.toString())+p
+ }).join('')||'0'
+}
+function partial8(ts,y){
+ let out=[]
+ for(let [a,m,n,f] of ts){
+  if(y?n:m)out.push(term8(a*BigInt(y?n:m),y?m:m-1,y?n-1:n,f))
+  if(!y&&f.startsWith('E'))out.push(term8(a,m,n,f))
+  if(y&&/[CS]$/.test(f))out.push(term8(f.endsWith('C')?-a:a,m,n,f.replace(/[CS]$/,f.endsWith('C')?'S':'C')))
+  if(f==='A'||f==='B')out.push(term8((f==='B')!==y?-a:a,m,n,f==='A'?'B':'A'))
+ }
+ return collect8(out)
+}
+function slice8(ts,j){
+ let out=[]
+ for(let [a,m,n,f] of ts){
+  if(j===66){
+   if(f==='A')continue
+   if(f==='B')f=''
+   if(f&&f!=='E')return null
+   out.push(term8(a,m+n,0,f));continue
+  }
+  const y=j===65||j===74,one=j===73||j===74
+  if(!one&&(y?n:m))continue
+  if(one&&f&&(!y||f!=='E'))return null
+  if(y&&f.endsWith('S'))continue
+  if(f==='A'||f==='B'){if(!y&&f==='A')a=-a;f=f==='A'?'S':'C'}
+  else f=y?f.replace(/[CS]/,''):f.replace('E','')
+  
+  out.push(term8(a,y?m:n,0,f))
+ }
+ return collect8(out)
+}
+const tool8=[81,63,64,65,66,67,68,69,73,74]
+const modes8={63:[63,68],65:[65,69,74,73]}
+function result8(e,j){
+ let t=e.xy
+ if(!t)return null
+ if(j===63||j===68)return partial8(t,j===68)
+ if(j===64)return partial8(partial8(t,false),true)
+ if(j===67)return collect8([...partial8(partial8(t,false),false),...partial8(partial8(t,true),true)])
+ if([65,66,69,73,74].includes(j))return slice8(t,j)
+ if(j===0||j===3){
+  for(let k=0;k<(j===3?3:1);k++)t=partial8(t,false)
+  return t
+ }
+ return null
+}
+function plane8(e,t,force=false){
+ e.dim=force&&t.length?2:1
+ e.xy=null
+ if(!t.length){poly(e,[]);e.zero=true;return}
+ if(!force&&t.every(z=>!z[2]&&!z[3])){poly(e,t.map(([v,x])=>[v,x]));return}
+ if(!force&&t.length===1&&t[0][3]==='E'&&!t[0][1]&&!t[0][2]&&t[0][0]===1n){poly(e,[[1n,1]]);e.layers=1;return}
+ if(!force&&t.filter(z=>z[3]).length===1&&t.some(z=>['C','S'].includes(z[3])&&!z[1]&&!z[2])){
+  let [a,,,f]=t.find(z=>z[3]);e.tail=t.filter(z=>!z[3]).map(([v,x])=>[v,x]);e.freq=1;e.kind=23;e.special=true;e.phase=+(f==='C')+(a<0n?2:0);e.factor=a<0n?-a:a;return
+ }
+ e.xy=t;e.special=true;e.n=Math.max(...t.map(z=>z[1]+z[2]))
+}
+function shape8(kind,k){
+ let t=term8,m=2+k%5,n=1+k%3,a=1+k%4
+ switch(kind){
+ case 75:return [t(a,m,n)]
+ case 76:return [t(1,m),t(a,0,n)]
+ case 77:return [t(a,0,n,'E'),t(1,1,1)]
+ case 78:return [t(1,m),t(-1,0,m),...(k%2?[t(1,0,0,'A')]:[])]
+ case 79:return k%2?[t(1,0,0,'EC')]:[t(a,2),t(-a,0,2)]
+ case 80:return [[t(1,8,3),t(1,3,8)],[t(1,0,0,'EC')],[t(1,7),t(-1,0,7),t(1,0,0,'A')],[t(1,1)]][k]
+ }
+}
+function apply8(e,j){
+ let t=result8(e,j)
+ plane8(e,t,!cuts81.includes(j))
+}
+function solve(e,j){
+ let z=stepCore(e,j)
+ if(z?.zero)z.dim=1
+ if(z&&e.surface&&z.zero&&e.stage<3){
+  z.zero=false;z.kind=80;z.stage=e.stage+1;z.special=false;z.layers=0;z.constant=null;z.base=0;z.den=1n
+  plane8(z,shape8(80,z.stage),z.stage<3)
+ }
+ return z
+}
+function waves8(i,raid,seed){
+ let list=[],d=i-30,count=[12,17,19,22,24,28,32][d]
+ let pool=['AA','AAA','BAB','CAB','DABC','EBDAC','ABCDE'][d]
+ for(let k=0;k<count;k++){
+  let kind=75+pool.charCodeAt(k%pool.length)-65
+  let r=[2,1,3,0,4][k%(d===0?1:d<3?3:5)]
+  let v={r,at:2+k*(raid?2.55:5.4-d*.44),kind,n:1,idx:seed+k,level:i,raid}
+  if(k%5===4){v.kind=undefined;v.n=3+d;v.variant=k}
+  list.push(v)
+ }
+ if(d===6)list.push({r:2,at:raid?31:45,kind:80,n:1,level:i,raid})
+ if(raid)[12,14,23,28,38,27,24,14,12,38,23,28,27,38,14].forEach((kind,k)=>list.push({r:k%5,at:6+4.7*k,kind,n:kind===38?7:kind===27?4:1,idx:k,level:i,raid}))
+ return list.sort((a,b)=>a.at-b.at)
+}
+function swap8(p){
+ let choices=modes8[p.j]
+ if(p.lock>game.t)return toast('切换冷却中')
+ p.op=choices[(choices.indexOf(p.op)+1)%choices.length];p.lock=game.run?game.t+2:0
+ p.el.firstChild.outerHTML=unit(p.j,symbols[p.op],false,true)
+ setHint('当前 '+symbols[p.op]+'　·　再次点植株切换');sound('cast')
+}
+function shoot8(g,p){
+ let j=p.op
+ if(p.j===67&&p.age<12){p.el.lastChild.hidden=false;p.el.lastChild.textContent=Math.ceil(12-p.age)+'s';return}
+ p.el.lastChild.hidden=true
+ let e=g.enemies.filter(e=>e.x<=8.2&&e.x>=p.x-.5&&e.r===p.r&&valid(e,j)).sort((a,b)=>a.x-b.x)[0]
+ if(!e)return
+ if(p.j===65||p.j===81){if(Math.abs(e.x-p.x)>.58)return;p.h=0;p.el.remove();hurt(e,j);return}
+ let el=node('anim bolt',p.x+.2,p.r+.46)
+ g.shots.push({x:p.x+.45,e,el,j,source:p})
+ el.style.filter="hue-rotate(132deg)";anim(p.el,[{translate:"-.45cqw 0"},{translate:".2cqw 0"},{translate:"0 0"}],230);p.wait=({63:2.5,64:5,66:10,67:7})[p.j];sound('shot')
+}
+
+const operations=[0,3,4,5,6,17,19,20,22,35,36,51,52,53,54,55,61,62,...tool8,70,71,72]
+const opName=j=>j>=70&&j<=72?['lim₀⁺','lim∞','lim₁'][j-70]:symbols[j]
+const opCard=j=>j===68?63:[69,73,74].includes(j)?65:j>=70&&j<=72?21:j
 function availableOps(e,bank){
  return operations.filter(j=>(!bank||bank.includes(opCard(j)))&&valid(e,j))
 }
 const valueLabel=(e,j)=>e.seq&&j===71?'limₙ→∞':opName(j)
 function makeButtons(e,bank,act,fee=false){
  return availableOps(e,bank).map(j=>{
-  const result=solve(e,j),next=fmt(result)
+  const result=solve(e,j),next=display81(result)
   const effect=e.b?'盾 −1':e.seq&&e.boss&&result.stage>e.stage?'破层 → ':j===19&&!limitForm(e)?'≈ ': '→ '
   return '<button class="step7 '+(result.zero?'zero7':'')+'" onclick="'+act+'('+j+')" title="'+data[opCard(j)][1]+'"><b>'+valueLabel(e,j)+'</b><span>'+(e.b?effect:effect+next)+'</span>'+(fee?'<small>'+inkCost(j)+' 墨</small>':'')+'</button>'
  }).join('')
 }
 function note7(e){
+ if(e.dim===2){
+  const independent=!e.xy||!partial8(e.xy,true).length
+  return 'ℝ² · 自变量 x、y　'+(independent?'此式不随 y 变化，沿 y 求导为 0。':!partial8(e.xy,false).length?'此式不随 x 变化，沿 x 求导为 0。':'偏导保留二元身份。截面和对角投影会降为一元。')
+ }
+ return (e.seq?'自变量 n　':limitForm(e)?'':'一元 · 自变量 x　')+hint81(e)
+}
+function hint81(e){
  if(e.b)return '先用求导击破 '+e.b+' 层盾。'
  if(e.seq)return '前五项　'+firstTerms(e)+' …'
  if(e.log)return monoLog(e)?'x > 0。求导会产生分式，自动求导仅在有倒数藤或收敛透镜接应时出手。':'正半轴上可还原真数。含常数 1 时也可在零点局部展开。'
@@ -1396,7 +1758,7 @@ function note7(e){
  if(e.layers)return '剩余 '+e.layers+' 层指数。'
  return '普通求导 '+(e.n+1)+' 次可以归零。'
 }
-const inkCost=j=>[3,35,36,52,53,54,55,61,62,70,71,72].includes(j)?4:3
+const inkCost=j=>j===81?6:[3,35,36,52,53,54,55,61,62,70,71,72].includes(j)?4:3
 function aim(e){
  let g=game
  if(e.dead)return
@@ -1409,7 +1771,7 @@ function aim(e){
  let limits=p?[70,71,72].filter(j=>valid(e,j)):[]
  let lotus=limits.length?'<div class="lotus7">极限莲花　'+(p.wait>0?Math.ceil(p.wait)+' 秒后就绪':g.money<50?'需要 50 数能':limits.map(j=>btn(valueLabel(e,j)+'　ϟ50','cast('+(j-70)+')','gold')).join(''))+'</div>':''
  let manual=lv||g.raid?'<div class="manual7">手写算符　◆ '+g.ink+' / 6　<small>从知识库借用一次，点下即施放</small></div><div class="steps7">'+makeButtons(e,owned(),'writeOp',true)+'</div>':''
- pop(fmt(e),'<p>'+note7(e)+'</p>'+lotus+manual,btn('返回战斗','closePop()','gold'),'第 '+(e.r+1)+' 行　 /　'+data[e.j][0])
+ pop(display81(e),'<p>'+note7(e)+'</p>'+lotus+manual,btn('返回战斗','closePop()','gold'),'第 '+(e.r+1)+' 行　 /　'+data[e.j][0])
  $('veil').firstChild.classList.add('analyze7')
 }
 function cast(i){
@@ -1462,8 +1824,14 @@ function hurt(e,j){
  if(!next)return
  const old={...e},g=game
  Object.assign(e,next)
+ if(old.dim!==e.dim&&!e.zero&&old.stage===e.stage){
+  const up=e.dim===2,mesh=node('anim fold81',e.x+.1,e.r+.1)
+  const frames=[{transform:'scaleY(.04)',opacity:.9},{transform:'skewX(-18deg) scaleY(1)',opacity:.78}]
+  anim(mesh,[...(up?frames:frames.reverse()),{opacity:0,transform:up?'scale(1.18)':'scaleY(.02)'}],500,true)
+  chime(up?[392,587,880]:[880,587,392]);setHint(up?'已升维 · 现在沿 y 求导可归零':'已降维 · 剩余自变量 x')
+ }
  if(!old.b){
-  const family=j===3?0:j===55?51:opCard(j)
+  const family=j===3||j===63?0:j===55?51:opCard(j)
   if(e.lastOp!=null&&e.lastOp!==family&&!e.linked){
    e.linked=true;g.links++;save.links=(save.links||0)+1
    g.ink=Math.min(6,g.ink+1)
@@ -1472,18 +1840,19 @@ function hurt(e,j){
   }
   e.lastOp=family
  }
- let stat=({4:'peels',6:'roots',17:'inv',19:'series',22:'hop',36:'mirror'})[j]||(j>=70?'limits':null)
+ let stat=({4:'peels',6:'roots',17:'inv',19:'series',22:'hop',36:'mirror'})[j]||(j>=70&&j<=72?'limits':null)
  if(stat)save[stat]=(save[stat]||0)+1
  if(j===61)save.lenses=(save.lenses||0)+1
  if(old.b){impact(e,'shield');sound('boom')}
  else if(old.gate&&[0,3].includes(j))impact(e,'gate')
  else if([0,3].includes(j))impact(e,j)
  else{
-  let cue=j>=70?21:({51:19,52:5,53:36,54:21,55:19,61:36,62:22})[j]||j
+  let cue=tool8.includes(j)?22:j>=70?21:({51:19,52:5,53:36,54:21,55:19,61:36,62:22})[j]||j
   let eq=({51:'Δa = Ea − a',52:'(E − q) f',53:'f + τ½ f',54:'lim → 0',55:'Δ²',61:'½[f(x) − f(−x)]',62:old.log?'xD':'xD − '+old.n})[j]
-  impact(e,cue,j>=70?opName(j)+' = '+fmt(e):eq?eq+(e.zero?' = 0':' → '+fmt(e)):j===35?'∫₀¹ f dx = '+fmt(e):null)
+  impact(e,cue,tool8.includes(j)?symbols[j]+' → '+fmt(e):j>=70?opName(j)+' = '+fmt(e):eq?eq+(e.zero?' = 0':' → '+fmt(e)):j===35?'∫₀¹ f dx = '+fmt(e):null)
  }
  if(e.zero)return dropFoe(e)
+ if(e.surface&&e.stage!==old.stage){sound('boom');toast('曲面重构 · '+['','调和曲面','镜像崩解','最后的直线'][e.stage]);if(e.stage<3)for(let r of [1,3])spawn({r,kind:75+e.stage,n:1})}
  if(e.boss)bossResponse(e,old)
  if(j===4||j===20)setHint(fmt(old)+' → '+fmt(e)+'　·　'+note7(e))
  redraw(e)
@@ -1500,7 +1869,7 @@ function autoTarget(g,e,j){
  if(j===18||e.b)return true
  // Don't rotate a sine out of range while an odd-function finisher is in flight.
  const ready=k=>g.shots.some(s=>s.e===e&&s.j===k)||g.plants.some(m=>m.j===k&&m.h>0&&m.r===e.r&&m.x<=e.x+.5&&m.wait<=0)
- if(j!==36&&oddTarget(e)&&ready(36))return false
+ if(e.xy&&[0,3].includes(j)&&[64,66,67].some(k=>ready(k)&&result8(e,k)?.length===0))return false; if(j!==36&&oddTarget(e)&&ready(36))return false
  if([0,3,51,55].includes(j)&&([6,17,19,35,52,53,61,62].some(k=>valid(e,k)&&ready(k))))return false
  return true
 }
@@ -1528,7 +1897,7 @@ function takeRule(k){
 }
 // 叠式：同行或相邻行，横向距离不超过两格。只对可精确化简的组合开放。
 function mergeResult(a,b,sign){
- if(a.boss||b.boss||a.kind===37||b.kind===37||a.dead||b.dead)return
+ if(a.dim!==b.dim||a.boss||b.boss||a.kind===37||b.kind===37||a.dead||b.dead)return
  const k=BigInt(sign)
  if(sign===-1&&fmt(a)===fmt(b)&&!!a.seq===!!b.seq)return []
  if(polynomial(a)&&polynomial(b)){
@@ -1574,7 +1943,7 @@ function mergePair(i){
  anim(beam,[{scale:'0 1'},{scale:'1 1',offset:.42},{opacity:0,scale:'1 3'}],440,true)
  dropFoe(b)
  if(!result.length)dropFoe(a)
- else{poly(a,...result);a.kind=undefined;a.lastOp=63;redraw(a)}
+ else{poly(a,...result);a.kind=undefined;a.lastOp=-1;redraw(a)}
  impact(a,36,'f '+(sign>0?'+':'−')+' g = '+fmt(a))
  g.pairCheck=0;hud();chime([587,880,1174])
 }
@@ -1728,8 +2097,8 @@ return events.sort((a,b)=>a.at-b.at)}
 function battle(i,raid,deck,events){
 lv=i;let max=deck.length
 let roster=[...new Set([...unlocks[i].filter(j=>!isPlant(j)),...deck,...events.map(e=>e.kind??rank(e.n)),...(i===9?[10]:[])])]
-game={raid,run:false,ach:goals().map(g=>g[2]>=g[3]),t:0,hp:3,money:raid?raids[indexOfChapter(i)][2]:[150,200,325,350,525,325,475,600,725,800,350,550,800,1050,975,400,550,700,850,1000,500,575,775,850,975,575,750,875,1050,1625][i],plants:[],enemies:[],shots:[],deck,nextPhase:74,cd:Array(data.length).fill(0),wards:Array(5).fill(true),events,total:events.length,pick:i===0?-1:deck[0],max,queue:roster.filter(j=>!save.seen.includes(j)),tut:i===0?1:0,stepNum:0}
-show(`<div class="battle ${raid?'raid':''} ${i>=25?'night sky6':i>=20?'night temple':i>=15?'night abyss':i>=10?'night maze':i>4?'night':''}"><header>${btn(icon('home'),'leave()')}<b>${mission(i,raid)}　${raid?raids[indexOfChapter(i)][0]:names[i]}</b><span class="hearts" id=health></span><span class="sp small" id=count></span><div class=meter><div id=progress></div></div>${i?btn('合项','pairPanel()','','pair7')+btn('◆ 4','inkInfo()','','ink7'):''}${btn('提示','hint()')}${volBtn()}${btn(rate+'×','speed()','','fast')}${btn(icon('pause'),'pause()')}</header><div class="rack ${deck.length>7?'compact':''}"><div class=bank id=bank></div>${range(deck.length,k=>{let j=deck[k];return `<button id="seed${j}" class="seed" title="${data[j][1]}" onclick="pick(${j})">${unit(j)}<span>${({3:'三阶花',17:'反三角',19:'泰勒花',22:'双头花',35:'定积分',36:'对称镜'})[j]||data[j][0]}<span class=price>ϟ ${data[j][3]}</span></span><span class=clock></span></button>`})}<button class="seed sp" id=remove style="width:5cqw" onclick="pick(7)">×<br>移除</button></div>
+game={raid,run:false,ach:goals().map(g=>g[2]>=g[3]),t:0,hp:3,money:raid?raids[indexOfChapter(i)][2]:[150,200,325,350,525,325,475,600,725,800,350,550,800,1050,975,400,550,700,850,1000,500,575,775,850,975,575,750,875,1050,1625,425,650,675,925,1025,1275,1675][i],plants:[],enemies:[],shots:[],deck,nextPhase:74,cd:Array(data.length).fill(0),wards:Array(5).fill(true),events,total:events.length,pick:i===0?-1:deck[0],max,queue:roster.filter(j=>!save.seen.includes(j)),tut:i===0?1:0,stepNum:0}
+show(`<div class="battle ${raid?'raid':''} ${i>=30?'night city8':i>=25?'night sky6':i>=20?'night temple':i>=15?'night abyss':i>=10?'night maze':i>4?'night':''}"><header>${btn(icon('home'),'leave()')}<b>${mission(i,raid)}　${raid?raids[indexOfChapter(i)][0]:names[i]}</b><span class="hearts" id=health></span><span class="sp small" id=count></span><div class=meter><div id=progress></div></div>${i?btn('合项','pairPanel()','','pair7')+btn('◆ 4','inkInfo()','','ink7'):''}${btn('提示','hint()')}${volBtn()}${btn(rate+'×','speed()','','fast')}${btn(icon('pause'),'pause()')}</header><div class="rack ${deck.length>7?'compact':''}"><div class=bank id=bank></div>${range(deck.length,k=>{let j=deck[k];return `<button id="seed${j}" class="seed" title="${data[j][1]}" onclick="pick(${j})">${unit(j)}<span>${({3:'三阶花',17:'反三角',19:'泰勒花',22:'双头花',35:'定积分',36:'对称镜'})[j]||data[j][0]}<span class=price>ϟ ${data[j][3]}</span></span><span class=clock></span></button>`})}<button class="seed sp" id=remove style="width:5cqw" onclick="pick(7)">×<br>移除</button></div>
 <div class=arena><div class=grid id=grid>${range(45,k=>`<button aria-label="${Math.floor(k/9)+1}行${k%9+1}列" class=tile id="tile${k}" onclick="place(${k})">${svg(group(`translate(${k*43%86+5} ${k*31%72+12})`,path('M-6 -6L0 2L4 -9L2 2L9 -3L3 5H-3Z','#235f3b31')+(k%6===1?el(3,-8,3,3,'#fffbc7'):'')))}</button>`)}${range(5,r=>`<div id="ward${r}" class=shield style="top:${r*20}%">${svg(path('M10 22L50 6L90 22L86 57Q81 79 50 94Q20 79 14 57Z','#fbb04c','#704b39',4)+path('M19 28L50 15L81 28L77 54Q72 73 50 84Q28 73 23 54Z','#ffdf79','#fff0aa',4)+'<text x="50" y="66" fill="#844f22" text-anchor="middle" font-size="50" font-family="Georgia" font-weight="bold">0</text>')}</div><div class=warn id="warn${r}" style="top:${r*20}%">◀</div>`)}</div></div>
 <div class=foot><div class=hint id=hint></div>${btn('重新布阵','restart()')}${btn('开始进攻 ▶','start()','gold','go')}</div></div>`,'battle')
 let perks=bonus(i);Object.assign(game,{links:0,ink:4,refill:22,seed:draft.seed,cool:perks.cd,money:game.money+perks.cash});setHint(i===0?'① 点击上方的求导草卡片。':brief());hud();intro()}
@@ -1758,11 +2127,11 @@ function place(k){let g=game,x=k%9,r=Math.floor(k/9),j=g.pick,old=g.plants.find(
 if(g.tut===1||j<0)return toast('先点求导草卡片')
 if(g.tut===2&&k!==20)return toast('点中路的金色 + 格')
 if(j===7){if(old){g.money+=Math.floor(data[old.j][3]/(g.rule===3?1:2));old.el.remove();g.plants.splice(g.plants.indexOf(old),1);hud()}return}
-if(old)return toast('此格已种植')
+if(old&&modes8[old.j]&&!g.armed&&j!==7)return swap8(old);if(old)return toast('此格已种植')
 if(j===21&&(g.plants.some(p=>p.r===r&&p.j===21)||g.plants.filter(p=>p.j===21).length>=2))return toast('每行限一株极限莲花，全场限两株。')
 if(g.cd[j]>0||g.money<data[j][3])return toast(g.cd[j]>0?'冷却中，还需 '+Math.ceil(g.cd[j])+' 秒':'数能不足，每 6 秒自动获得 25')
 let e=g.enemies.find(e=>!e.dead&&e.r===r&&Math.round(e.x)===x&&canLog(e))
-let p={j,k,x,r,h:data[j][5],wait:j===43?18:j===49?8:j===50?5:j===21?8:j===3?10:j===1?12:0,age:0,el:node('actor',x,r,unit(j,'',j===3,true)+'<div class="hp hide"><div></div></div><span class=time hidden></span>')}
+let p={j,k,x,r,h:data[j][5],wait:j===43?18:j===49?8:j===50?5:j===21?8:j===3?10:j===1?12:0,age:0,el:node('actor',x,r,unit(j,'',j===3,true)+'<div class="hp hide"><div></div></div><span class=time hidden></span>')};p.op=j
 if(j===3){p.el.lastChild.hidden=false;p.el.lastChild.textContent='10s'};if(j===21){p.el.lastChild.hidden=false;p.el.lastChild.textContent='8s'}
 p.el.firstChild.classList.add('plant-idle');p.el.firstChild.style.animationDelay=(-k%4)+'s';g.plants.push(p);g.money-=data[j][3];if(g.run)g.cd[j]=data[j][4]*g.cool
 anim(p.el,[{scale:.1},{scale:1.17,offset:.65},{scale:1}],320);sound('plant');fx(x,r,'','#aeff83')
@@ -1781,7 +2150,7 @@ function rank(n){return n===0?7:n<=3?8:n<=6?9:10}
 
 
 
-function redraw(e){e.j=e.special||e.boss||e.kind===37||e.gate?e.kind:e.log||e.layers?e.kind:rank(e.n);e.el.innerHTML=formulaLabel(e)+(e.seq&&e.boss?'<span class=time>核 '+(4-e.stage)+'/4</span>':e.special&&e.kind===31?'<span class=time>盾 '+(3-e.stage)+'</span>':e.special&&[29,30].includes(e.kind)?'<span class=time>→'+(e.kind-29)+'</span>':e.kind===16&&e.layers?'<span class=time>'+e.layers+' 层</span>':e.b?`<span class=time>盾 ${e.b}</span>`:'')}
+function redraw(e){e.j=e.dim===2&&e.liftName!=null?e.liftName:e.special||e.boss||e.kind===37||e.gate?e.kind:e.log||e.layers?e.kind:rank(e.n);e.el.innerHTML=formulaLabel(e)+(e.surface?'<span class=time>幕 '+(e.stage+1)+'/4</span>':e.seq&&e.boss?'<span class=time>核 '+(4-e.stage)+'/4</span>':e.special&&e.kind===31?'<span class=time>盾 '+(3-e.stage)+'</span>':e.special&&[29,30].includes(e.kind)?'<span class=time>→'+(e.kind-29)+'</span>':e.kind===16&&e.layers?'<span class=time>'+e.layers+' 层</span>':e.b?`<span class=time>盾 ${e.b}</span>`:'')}
 
 
 
@@ -1841,7 +2210,7 @@ game.shots.push({x:p.x+.45,e,el,j,source:p});sound('shot');anim(p.el,[{translate
 
 function tick(dt){let g=game;if(!g.run)return;let t=g.t+=dt;if(Math.floor(t/6)>Math.floor((t-dt)/6))g.money+=25
 for(let i of g.deck)g.cd[i]=Math.max(0,g.cd[i]-dt)
-while(g.events.length&&g.events[0].at<=t)spawn(g.events.shift());if(lv>=10)newTick(g,t,dt)
+while(g.events.length&&g.events[0].at<=t)spawn(g.events.shift());if(lv>=10||g.deck.includes(18))newTick(g,t,dt)
 if(g.firstPair&&!($('veil').innerHTML)){
  g.firstPair=false;save.pairLesson=true;keep();pairPanel();return
 }
@@ -1850,11 +2219,12 @@ if(lv&&!g.breakTaken&&g.events.length<=g.total*.55&&!$('veil').innerHTML){interm
 const dilate=g.rule===2&&t<g.until?.5:1
 for(let p of g.plants){
 if(p.h<=0)continue
-p.age+=dt;p.wait-=dt*([0,3,5,6,17,18,19,22,35,36,40,44,47,48,50,51,52,53,54,55,61,62].includes(p.j)&&(p.j!==3||p.ready)?((g.rule===4&&t<g.until?.75:0)+(g.plants.some(z=>z.h>0&&z.j===46&&z.r===p.r&&Math.abs(z.x-p.x)===1)?2:1)):1)
+p.age+=dt;p.wait-=dt*([0,3,5,6,17,18,19,22,35,36,40,44,47,48,50,51,52,53,54,55,61,62,63,64,66,67].includes(p.j)&&(p.j!==3||p.ready)?((g.rule===4&&t<g.until?.75:0)+(g.plants.some(z=>z.h>0&&z.j===46&&z.r===p.r&&Math.abs(z.x-p.x)===1)?2:1)):1)
 if(p.j===3&&p.age-dt<10&&p.age+1e-8>=10&&!p.ready){p.ready=true;p.el.firstChild.outerHTML=unit(3,'',false,true);p.el.lastChild.hidden=true;save.ripe++;keep();fx(p.x,p.r,'D³','#c5a1ff',14);chime([523,659,784])}
 if(p.j===3&&!p.ready)p.el.lastChild.textContent=Math.ceil(10-p.age)+'s'
 if(p.j===21){p.el.lastChild.textContent=p.wait>0?Math.ceil(p.wait)+'s':'就绪';p.el.lastChild.classList.toggle('charged',p.wait<=0);continue}
 if(p.wait>1e-8||p.j===2)continue
+if(p.j===81||p.j>=63&&p.j<=67){shoot8(g,p);continue}
 if(extraPlant(g,p))continue
 if(p.j===1){p.wait=12;g.money+=25;fx(p.x,p.r,'+25');tone(980,1400,.045,.2);continue}
 if(p.j===4){let e=g.enemies.find(e=>e.r===p.r&&canLog(e)&&Math.abs(e.x-p.x)<.56);if(e)peel(p,e);continue}
@@ -1866,7 +2236,7 @@ if(s.from!=null)s.el.style.top=20*(s.from+.46+(s.e.r-s.from)*Math.min(1,(s.x-s.o
 if(s.e.dead||s.x>=s.e.x+.15){if(s.source&&!valid(s.e,s.j))s.source.wait=0;else for(let step=0;step<(s.steps||1)&&valid(s.e,s.j);step++)hurt(s.e,s.j);s.el.remove();return false}return true})
 for(let e of g.enemies){if(e.dead)continue
 if(e.kind===16&&e.layers&&e.layers<3&&(e.regen-=dt)<=0){e.regen=20;if(e.layers<3){e.layers++;redraw(e);toast('指数之王恢复了一层外壳！')}}
-let wall=g.plants.find(p=>p.r===e.r&&p.j!==4&&p.j!==20&&p.h>0&&e.x>=p.x-.5&&e.x-p.x<.64)
+let wall=g.plants.find(p=>p.r===e.r&&p.j!==4&&p.j!==20&&p.j!==65&&p.j!==81&&p.h>0&&e.x>=p.x-.5&&e.x-p.x<.64)
 if(wall){wall.h-=dt*dilate*(g.raid?1.3:1)*(e.boss?78:10+2*e.a);wall.el.children[1].classList.remove('hide');wall.el.children[1].firstChild.style.width=Math.max(0,100*wall.h/data[wall.j][5])+'%'
 if((e.bite-=dt)<=0){e.bite=.8;anim(wall.el,[{rotate:'-9deg',filter:'brightness(1.6)'},{rotate:'0deg',filter:'none'}],190);sound('bite')}
 if(wall.h<=0){wall.el.remove();fx(wall.x,wall.r,'','#85d583')}}
@@ -1879,7 +2249,7 @@ e.el.style.left=(e.x*10+.2)+'cqw';e.el.style.visibility=e.x>8.49?'hidden':'visib
 g.enemies=g.enemies.filter(e=>!e.dead);g.plants=g.plants.filter(p=>p.h>0)
 arrange(g);if(!g.hp||!g.enemies.length&&!g.events.length&&!g.revive)finish(g.hp>0)}
 function finish(win){
- let g=game,x=g.raid,c=indexOfChapter(lv),first=win&&!x&&!passed(lv),boss=lv%5===4,key=mission(lv,x)
+ let g=game,x=g.raid,c=indexOfChapter(lv),first=win&&!x&&!passed(lv),boss=isFinal(lv),key=mission(lv,x)
  g.run=false;hud()
  const prev=save.grades[key]||0;g.gain=(x?!save.raids.includes(lv):first)?boss?2:1:0
  if(win){
@@ -1893,11 +2263,14 @@ function finish(win){
  let actions=btn('地图','map('+c+')')+btn('再战','enter('+lv+','+x+')')
  if(win&&boss&&!x)actions+=btn('X'+num(lv)+' 突袭','enter('+lv+',true)','red')
  if(win&&!x){
-  if(lv%5===0)actions+=btn('选择支路','map('+c+')','gold')
-  else if(lv<29){let next=lv%5===1?lv+2:lv+1;actions+=btn('继续 '+num(next),'enter('+next+')','gold')}
+ let chapter=chapters[c],paths=chapter.edges.flatMap((p,k)=>p.includes(lv-chapter.start)?[k+chapter.start]:[])
+ if(paths.length===1)actions+=btn('继续 '+num(paths[0]),'enter('+paths[0]+')','gold')
+ else if(paths.length>1)actions+=btn('选择支路','map('+c+')','gold')
+ else if(c!==5&&mainIds.includes(lv+1)&&openLevel(lv+1))actions+=btn('继续 '+num(lv+1),'enter('+(lv+1)+')','gold')
+
  }
  if(win)actions+=btn('研究 ✦ '+points(),'library()')
- if(win)victory(g,c,key,false,null,actions,prev);else pop('原点失守',unit([11,16,25,31,39,60][c])+'<p>'+brief()+'</p>',actions,key+'　·　'+(x?raids[c][0]:names[lv]))
+ if(win)victory(g,c,key,false,null,actions,prev);else pop('原点失守',unit([11,16,25,31,39,60,80][c])+'<p>'+brief()+'</p>',actions,key+'　·　'+(x?raids[c][0]:names[lv]))
  if(first&&boss)warning(lv)
 }
 document.onkeydown=e=>{if(mode!=='battle'||e.repeat||$('veil').innerHTML)return
